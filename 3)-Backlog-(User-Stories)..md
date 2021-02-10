@@ -1,6 +1,6 @@
 # User Stories
 ## US1) Page Vitrine
-En tant qu'utilisateur non-inscrit, je souhaite pouvoir accéder à une page vitrine afin d'obtenir un présentation du professeur.
+En tant qu'utilisateur non-inscrit, je souhaite pouvoir accéder à une page vitrine afin d'obtenir une présentation du professeur.
 ## US2) Inscription
 En tant qu'utilisateur non connecté, je souhaite pouvoir fournir, lors de mon inscription, mon nom et prénom, mon adresse mail et mon adresse afin de faciliter les échanges avec le professeur.
 ## US3) Connexion
