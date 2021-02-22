@@ -1,4 +1,9 @@
 # User Stories
+Les différents types d'utilisateurs pour ce site web sont:
+- utilisateurs non-connectés
+- étudiants inscrits sur le site
+- professeur
+- admin (dev)
 ## US1) Page Vitrine
 En tant qu'utilisateur non-inscrit, je souhaite pouvoir accéder à une page vitrine afin d'obtenir une présentation du professeur.
 ## US2) Inscription
