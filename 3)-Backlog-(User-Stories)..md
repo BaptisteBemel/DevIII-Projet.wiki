@@ -6,6 +6,7 @@ Les différents types d'utilisateurs pour ce site web sont:
 - admin (dev)
 ## US1) Page Vitrine
 En tant qu'utilisateur non-inscrit, je souhaite pouvoir accéder à une page vitrine afin d'obtenir une présentation du professeur.
+
 La page vitrine est la toute première page web qui apparaît aux yeux de n'importe quel  utilisateur (index).
 ## US2) Inscription
 En tant qu'utilisateur non connecté, je souhaite pouvoir fournir, lors de mon inscription, mon nom et prénom, mon adresse mail et mon adresse afin de faciliter les échanges avec le professeur.
