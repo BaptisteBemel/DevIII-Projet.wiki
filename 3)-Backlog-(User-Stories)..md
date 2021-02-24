@@ -26,55 +26,59 @@ En tant qu'étudiant, je souhaite pouvoir sélectionner une plage horaire dispon
 L'étudiant à la possibilité de voir les heures disponibles du professeur afin de s'y inscrire.
 ## US6) Administration du professeur sur son site
 En tant que professeur, je souhaite avoir la possibilité de modérer et gérer les comptes étudiants afin d'éviter les abus, faux comptes, ...
-## US7) Messagerie professeur
+## US7) Création profil élève
+En tant qu'élève inscrit je souhaite créer mon profil afin d'afficher mes informations pour le professeur.
+
+Lors de l'inscription des données ont été enregistrés et, ici, nous les affichons sur un profil propre à chaque utilisateur.
+## US8) Messagerie professeur
 En tant que professeur, je souhaite pouvoir accéder à une messagerie afin d'échanger avec ceux-ci.
 
 Une messagerie est disponible pour le professeur afin d'envoyer des messages, des images ou tout autre fichier souhaité aux élèves.
-## US8) Messagerie élève
+## US9) Messagerie élève
 En tant qu'élève je souhaite pouvoir accéder à une messagerie afin de proposer des rendez-vous au professeur et d'échanger avec celui-ci.
 
 Une messagerie est disponible pour l'élève afin d'envoyer des messages, des images ou tout autre fichier souhaité au professeur.
-## US9) Modification profil
+## US10) Modification profil
 En tant qu'étudiant, je souhaite pouvoir modifier certaines informations de mon compte afin de conserver mes données personnelles à jour.
 
 L'utilisateur du site pourra modifier ses informations à tout moment afin que le professeur puisse avoir des informations à jour de ses élèves.
-## US10) Consultation profil
+## US11) Consultation profil
 En tant que professeur, je souhaite pouvoir accéder à une fiche étudiante par élève afin de faciliter l'accès aux informations relatives des élèves.
 
 Le professeur a accès à tous les détails (sauf mot de passe) des personnes inscrites sur le site.
-## US11) Dépôt de ressources
+## US12) Dépôt de ressources
 En tant que professeur, je souhaite pouvoir déposer des ressources en ligne afin de faciliter l'apprentissage de chaque élève.
 
 Le professeur a la possibilité de publier des ressources que les élèves concernés par celles-ci pourront avoir accès.
-## US12) Récupération de ressources
+## US13) Récupération de ressources
 En tant qu'étudiant, je souhaite pouvoir accéder à des ressources en ligne afin de faciliter mon apprentissage.
 
 Les élèves concernés par les ressources émis par le professeur pourront les télécharger. 
-## US13) Mise en place de dépôt devoir
+## US14) Mise en place de dépôt devoir
 En tant que professeur, je souhaite pouvoir mettre en place des dépôt de devoir afin d'imposer des remises de travaux aux élèves.
 
 Le professeur peut ouvrir une zone où ses élèves pourront y déposer des travaux.
-## US14) Date limite de travaux
+## US15) Date limite de travaux
 En tant que professeur, je souhaite imposer une date limite de soumission aux devoirs afin d'assurer la remise des travaux dans les temps.
 
 Le professeur peut imposer une date et heure limite pour que les élèves puissent donner leurs travaux.
-## US15) Dépôt de travaux pour les élèves
+## US16) Dépôt de travaux pour les élèves
 En tant qu'étudiant, je souhaite pouvoir déposer des travaux afin de permette la correction de ceux-ci par le professeur.
 
 Les étudiants peuvent déposer des devoirs à condition que le professeur leur permette de le faire.
-## US16) Lier les adresses avec Google Map
+## US17) Lier les adresses avec Google Map
 En tant que professeur, je souhaite pouvoir accéder aux différentes adresses de mes élèves via Google Map afin de faciliter mes déplacements lors de cours à domicile.
 
 Un  bouton permet de rediriger l'adresse présente dans le profil d'une personne soit vers l'application Google Map sur smartphone soit directement dans l'application de navigateur Google Map.
-## US17) FAQ
+## US18) FAQ
 En tant que professeur, je souhaite pouvoir gérer l'espace de FAQ comme je le souhaite afin de fournir certaines infos aux utilisateurs non connectés.
 
 Le professeur peut gérer la zone FAQ (Foire Aux Questions).
-## US18) Question des utilisateurs non connectés
+## US19) Question des utilisateurs non connectés
 En tant qu'utilisateur non connecté, je souhaite pouvoir poser des questions afin d'avoir des infos supplémentaires sur ces cours.
 
 L'élève peut poser différentes questions dans la FAQ afin que le professeur y réponde.
-## US19) Consultation questions FAQ
+## US20) Consultation questions FAQ
 En tant que professeur, je souhaite pouvoir accéder aux questions posées par les utilisateurs non connectés.
-## US20) Dépôt questions cours
+## US21) Dépôt questions cours
 En tant qu'étudiant, je souhaite pouvoir déposer des ressources ainsi qu'une ou plusieurs questions relatives à ces ressources afin que le professeur puisse s'y préparer à l'avance.
