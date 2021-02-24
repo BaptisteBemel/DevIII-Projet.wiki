@@ -24,16 +24,16 @@ Le professeur a accès à un calendrier (planning) où ses dates de cours y sont
 En tant qu'étudiant, je souhaite pouvoir sélectionner une plage horaire disponible afin de prendre rendez-vous avec le professeur.
 
 L'étudiant à la possibilité de voir les heures disponibles du professeur afin de s'y inscrire.
-## US6) Messagerie professeur
+## US6) Administration du professeur sur son site
+En tant que professeur, je souhaite avoir la possibilité de modérer et gérer les comptes étudiants afin d'éviter les abus, faux comptes, ...
+## US7) Messagerie professeur
 En tant que professeur, je souhaite pouvoir accéder à une messagerie afin d'échanger avec ceux-ci.
 
 Une messagerie est disponible pour le professeur afin d'envoyer des messages, des images ou tout autre fichier souhaité aux élèves.
-## US7) Messagerie élève
+## US8) Messagerie élève
 En tant qu'élève je souhaite pouvoir accéder à une messagerie afin de proposer des rendez-vous au professeur et d'échanger avec celui-ci.
 
 Une messagerie est disponible pour l'élève afin d'envoyer des messages, des images ou tout autre fichier souhaité au professeur.
-## US8) Administration du professeur sur son site
-En tant que professeur, je souhaite avoir la possibilité de modérer et gérer les comptes étudiants afin d'éviter les abus, faux comptes, ...
 ## US9) Modification profil
 En tant qu'étudiant, je souhaite pouvoir modifier certaines informations de mon compte afin de conserver mes données personnelles à jour.
 
