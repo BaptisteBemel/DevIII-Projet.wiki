@@ -1,8 +1,10 @@
-## 1) PHP avec Symfony<br>
--PHP est plus simple d'utilisation grâce à son langage plus simple, contrairement à Node.js.<br>
--PHP est présent depuis plus longtemps que Node donc est plus complet de par son ancienneté.<br>
--PHP est synchrone et Node asynchrone.<br>
--PHP est compatible avec tous les services d'hébergement.<br><br>
--PHP est fort utilisé pour du développement Web alors que Python est plutôt orienté Web.<br>
--PHP est plus populaire que Python.<br>
--PHP est moins sécurisé que Python.
+# PHP
+## Avantages PHP
+* **Comptabilité** : PHP  est compatible avec la majorité des bases de données. 
+* **Prise en charge** : PHP est pris en charge par la majorité des services d'hébergements web.
+* **Popularité** : PHP est très répandu et la majorité des sites web l'utilisent. La popularité de ce langage nous a également motivé à l'étudier et à l'utiliser.
+
+## Sources
+* [Ryte](https://uxplanet.org/material-ui-vs-bootstrap-a-detailed-comparison-8fc9151db5ed)
+* [ApcPedagogie](https://apcpedagogie.com/pourquoi-utiliser-php/)
+* Cours Développement Informatique III
