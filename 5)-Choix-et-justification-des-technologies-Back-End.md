@@ -1,4 +1,4 @@
-# PHP
+# PHP avec Symfony
 ## Avantages PHP
 * **Comptabilité** : PHP  est compatible avec la majorité des bases de données. 
 * **Prise en charge** : PHP est pris en charge par la majorité des services d'hébergements web.
