@@ -1,3 +1,3 @@
 ## MySQL<br>
-MySQL étant une technologie utilisée depuis plusieurs année, elle est suffisamment avancée que pour être intéressante pour un petit projet. MariaDB serait plus utile sur des plus gros projets.<br><br>
-MySQL est open source contrairement à Oracle qui se trouve être onéreux. Il est devenu bien plus populaire grâce à cet argument.
+MySQL prend en charge plusieurs moteurs de stockage, chacun avec ses spécifications.<br>
+Grâce à sa simplicité de conception et de prise en charge des moteurs à stockage multiple, MySQL possède une haute performance comparé autres systèmes de bases de données relationnelles.
