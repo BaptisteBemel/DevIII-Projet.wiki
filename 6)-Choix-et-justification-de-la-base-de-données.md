@@ -9,3 +9,4 @@ Mais finalement, nous avons choisi MySQL pour sa longévité et sa grande popula
 ## Sources 
 * [guru99](https://www.guru99.com/mariadb-vs-mysql.html#:~:text=KEY%20DIFFERENCE,MySQL%20has%20lesser%20storage%20engines.&text=MariaDB%20is%20Open%20Source%20whereas,MariaDB%20is%20faster%20than%20MySQL.)
 * [panoply](https://blog.panoply.io/a-comparative-vmariadb-vs-mysql)
+* [geekflare](https://geekflare.com/fr/mysql-to-mariadb-migration/)
