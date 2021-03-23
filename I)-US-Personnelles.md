@@ -3,7 +3,7 @@
 | Prénom | N° d'US | Explication US       |
 | ------ | ------- | -------------------- |
 | Arthur |  4      | Disponibilité de rdv |
-| 
+| Nicolas|  7      | Création profil élève|
 
 # Description US
 ## Arthur - US 4 - Disponibilité de rendez-vous. 
