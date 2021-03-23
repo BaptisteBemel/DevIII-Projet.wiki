@@ -31,9 +31,10 @@ Ce formulaire sera situé dans l'interface de chaque étudiant.
 ## Maquettes
 
 ## Champs utilisés
+Le champ utilisé dans cette US sera un formulaire semblable à celui de l'inscription mais ne contenant que les éléments susceptibles de changer dans le temps (adresse, numéro de téléphone, ...).
 
 ## API et Lien utilisés
-
+Toutes les liaisons (envoi et récupération de données) avec la base de données se font directement dans Symfony.
 
 ## En cas de réussite
 Un message apparaîtra pour valider que les modifications ont bien été envoyées/appliquées à la base de données.<br>
