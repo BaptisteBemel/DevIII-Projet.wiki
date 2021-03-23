@@ -12,6 +12,6 @@ Cette US permettra au professeur de donner ces disponibilités d'horaire aux él
 Le point de l'API utilisé dans cette US sera la gestion et l'utilisation de la base de données, en effet les disponibilités du professeur seront envoyées à celle-ci après qu'il les ait validé dans un formulaire. Cette base de données est nécessaire pour une prochaine US qui permettre aux élèves de sélectionner parmi les disponibilités du professeur celle(s) qui l'arrange(nt) le mieux.
 
 ## Nicolas - US 7 - Création profil élève
-Cette US mets en place une page qui prend toutes les données relatives à un élève (utilisateur) du site. Ces informations seront visibles d'une certaine manière en fonction du publique qui la regardera.
+Cette US mets en place une page qui prend toutes les données relatives à un élève (utilisateur) du site et les affiches. Ces informations seront visibles d'une certaine manière en fonction du publique qui la regardera.
 
 ## Louis - US 10 - Modification Profil
