@@ -7,7 +7,7 @@
 | Nicolas|  7      | Création profil élève|
 | Louis |  10      | Modification Profil |
 
-### Nicolas - US 7 - Création profil élève
+# Nicolas - US 7 - Création profil élève
 
 ## Critères d'acceptation
 ## Explication US
