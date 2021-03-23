@@ -3,6 +3,7 @@
 | Prénom | N° d'US | Explication US       |
 | ------ | ------- | -------------------- |
 | Arthur |  4      | Disponibilité de rdv |
+| Baptiste | 5     | Prise de rdv         |
 | Nicolas|  7      | Création profil élève|
 | Louis |  10      | Modification Profil |
 
