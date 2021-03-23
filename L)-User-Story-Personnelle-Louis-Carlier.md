@@ -8,5 +8,15 @@
 | Louis |  10      | Modification Profil |
 
 # Louis - US 10 - Modification Profil
+
+## Critères d'acceptation
+## Explication US
+## Prérequis
+## Emplacement
+## Maquettes
+## Champs utilisés
+## API et Lien utilisés
+## En cas de réussite
+## En cas d'échec
 Avec cette US, chaque étudiant inscrit et ayant donc un compte enregistré dans la base de données aura la possibilité de modifier certaines informations présentes sur sa "fiche élève" visible par le professeur, afin de conserver ses données personnelles à jour. (Les informations de base présentes sur la fiche étant ajoutées dans la db lors de l'inscription de l'élève).<br><br>
 Cette User Story nécessite donc une interaction avec la base de données afin d'envoyer les bonnes instructions sql à effectuer afin de supprimer et de remplacer les données que l'élève désire modifier.<br> De cette manière lorsque le professeur consultera le profil d'un élève ayant modifié ses données, la requête retournera les informations "à jour" de l'élève.
