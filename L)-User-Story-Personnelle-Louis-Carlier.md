@@ -10,8 +10,8 @@
 # Louis - US 10 - Modification Profil
 
 ## Critères d'acceptation
-* L'étudiant peut modifier ses informations personnelle à l'aide d'un formulaire.
-* Les modifications faites par l'étudiant sont bien envoyées / appliquées à la base de données.
+* L'étudiant peut modifier ses informations personnelles à l'aide d'un formulaire.
+* Les modifications faites par l'étudiant sont bien envoyées/appliquées à la base de données.
 * Après modification des infos, la fiche de l'étudiant est à jour sur le site.
 
 ## Explication US
@@ -19,8 +19,14 @@ Avec cette US, chaque étudiant inscrit et ayant donc un compte enregistré dans
 Cette User Story nécessite donc une interaction avec la base de données afin d'envoyer les bonnes instructions sql à effectuer afin de supprimer et de remplacer les données que l'élève désire modifier.<br> De cette manière lorsque le professeur consultera le profil d'un élève ayant modifié ses données, la requête retournera les informations "à jour" de l'élève.
 
 ## Prérequis
+* Le compte du professeur doit être créé en mode admin et non pas en mode user (étudiant).
+* La liaison avec la base de données doit être créée et fonctionnelle.
+* Le système d'inscription et de connexion doit être implémenté.
+* L'ajout des fiches élèves inscrits visible par le professeur doit être implémenté.
 
 ## Emplacement
+Cette US sera accessible par les élèves inscrits pour leur propre "fiche".<br>
+Ce formulaire sera situé dans l'interface de chaque étudiant.
 
 ## Maquettes
 
@@ -28,6 +34,10 @@ Cette User Story nécessite donc une interaction avec la base de données afin d
 
 ## API et Lien utilisés
 
+
 ## En cas de réussite
+Un message apparaîtra pour valider que les modifications ont bien été envoyées/appliquées à la base de données.<br>
+De plus, après soumission, l'élève sera redirigé vers la "home page" de son interface dédiée.
 
 ## En cas d'échec
+Les champs du formulaire contiendront des conditions sur les valeurs qu'ils contiennent et retourneront éventuellement des erreurs si les valeurs ajoutées par l'élève sont incorrectes. Ceci d'une manière semblable aux formulaires d'inscription.
