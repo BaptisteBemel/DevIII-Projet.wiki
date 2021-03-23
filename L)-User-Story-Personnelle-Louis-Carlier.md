@@ -36,7 +36,8 @@ Le champ utilisé dans cette US sera un formulaire (zones de saisie de texte) se
 Cette page contiendra également un bouton afin de "submit" les données modifiées vers la base de données.
 
 ## API et Lien utilisés
-Toutes les liaisons (envoi et récupération de données) avec la base de données se font directement dans Symfony.
+Toutes les liaisons (envoi et récupération de données) avec la base de données se font directement dans Symfony.<br>
+En effet ce framework permet de gérer cela de manière autonome.
 
 ## En cas de réussite
 Un message apparaîtra pour valider que les modifications ont bien été envoyées/appliquées à la base de données.<br>
