@@ -8,7 +8,7 @@ Les paramètres sont les différents éléments remplis lors du formulaire par l
 ## 2.2) user_connexion : Permet la connexion des différents utilisateurs au site.
 Les paramètres sont l'identifiant et le mot de passe entrés par l'utilisateur dans le formulaire de connexion. Si ceux-ci sont déjà enregistrés et que le mot de passe proposé est identique à celui-ci enregistré, la connexion sera autorisée. Ces données seront envoyées sous format JSON.
 
-## 2.3) modif_user : Permet aux élèves inscrits de modifier leurs "fiches" visible par le professeur. 
+## 2.3) modif_user : Permet aux élèves inscrits de modifier leurs "fiches" visibles par le professeur. 
 Les paramètres sont les nouvelles données modifiées par l'élève dans le formulaire de modification. Ces nouvelles données seront envoyés sous format JSON.
 
 ## 2.4) lister_user : Permet au professeur d'avoir accès à une liste de ses différents élèves.
