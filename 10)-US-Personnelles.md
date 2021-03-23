@@ -1,0 +1,11 @@
+# Listing US Personnelles 
+
+| Prénom | N° d'US | Explication US       |
+| ------ | ------- | -------------------- |
+| Arthur |  4      | Disponibilité de rdv |
+| 
+
+# Description US
+## Arthur - US 4 - Disponibilité de rendez-vous. 
+Cette US permettra au professeur de donner ces disponibilités d'horaire aux élèves. Pour ce faire, je devrai implémenter une page uniquement disponible au professeur sur laquelle celui-ci retrouvera un calendrier sur lequel il pourra sélectionner ces disponibilités. <br>
+Le point de l'API utilisé dans cette US sera la gestion et l'utilisation de la base de données, en effet les disponibilités du professeur seront envoyées à celle-ci après qu'il les ait validé dans un formulaire. Cette base de données est nécessaire pour une prochaine US qui permettre aux élèves de sélectionner parmi les disponibilités du professeur celle(s) qui l'arrange(nt) le mieux.
