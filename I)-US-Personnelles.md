@@ -15,3 +15,4 @@ Le point de l'API utilisé dans cette US sera la gestion et l'utilisation de la 
 Cette US mets en place une page qui prend toutes les données relatives à un élève (utilisateur) du site et les affiches. Ces informations seront visibles d'une certaine manière en fonction du publique qui la regardera.
 
 ## Louis - US 10 - Modification Profil
+Avec cette US, chaque étudiant inscrit et ayant donc un compte enregistré dans la base de données aura la possibilité de modifier certaines informations présentes sur sa "fiche élève" visible par le professeur, afin de conserver ses données personnelles à jour. (Les informations de base présentes sur la fiche étant ajoutées dans la db lors de l'inscription de l'élève).
