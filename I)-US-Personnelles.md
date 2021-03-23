@@ -4,6 +4,7 @@
 | ------ | ------- | -------------------- |
 | Arthur |  4      | Disponibilité de rdv |
 | Nicolas|  7      | Création profil élève|
+| Louis |  10      | Modification Profil |
 
 # Description US
 ## Arthur - US 4 - Disponibilité de rendez-vous. 
@@ -12,3 +13,5 @@ Le point de l'API utilisé dans cette US sera la gestion et l'utilisation de la 
 
 ## Nicolas - US 7 - Création profil élève
 Cette US mets en place une page qui prend toutes les données relatives à un élève (utilisateur) du site. Ces informations seront visibles d'une certaine manière en fonction du publique qui la regardera.
+
+## Louis - US 10 - Modification Profil
