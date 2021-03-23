@@ -29,7 +29,7 @@ Cette US sera accessible par les élèves inscrits pour leur propre "fiche".<br>
 Ce formulaire sera situé dans l'interface de chaque étudiant.
 
 ## Maquettes
-
+![maquette](https://media.discordapp.net/attachments/675417046888218641/824027548434038875/Untitled_Diagram.png)
 
 ## Champs utilisés
 Le champ utilisé dans cette US sera un formulaire semblable à celui de l'inscription mais ne contenant que les éléments susceptibles de changer dans le temps (adresse, numéro de téléphone, ...).<br>
