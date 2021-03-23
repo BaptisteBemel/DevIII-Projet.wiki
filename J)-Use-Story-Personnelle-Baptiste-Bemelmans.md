@@ -28,6 +28,8 @@ Cette US permet aux utilisateurs connectés avec un rôle "élève" de choisir u
 Cette fonctionnalité ne sera disponible que pour les élèves à partir de leur page de calendrier. Via un bouton, une nouvelle page dédiée à la prise de rendez-vous s'ouvrira.
 
 ## Maquettes
+![1](https://user-images.githubusercontent.com/63234160/112229910-20b73e00-8c34-11eb-8e40-08374620a19a.PNG)
+![2](https://user-images.githubusercontent.com/63234160/112229969-43e1ed80-8c34-11eb-9ca9-fecb0dba4b87.PNG)
 
 ## Accès à la base de données
 La page de rendez-vous interagit avec la base de données via Symfony.
