@@ -10,6 +10,9 @@
 # Louis - US 10 - Modification Profil
 
 ## Critères d'acceptation
+* L'étudiant peut modifier ses informations personnelle à l'aide d'un formulaire.
+* Les modifications faites par l'étudiant sont bien envoyées / appliquées à la base de données.
+* Après modification des infos, la fiche de l'étudiant est à jour sur le site.
 
 ## Explication US
 Avec cette US, chaque étudiant inscrit et ayant donc un compte enregistré dans la base de données aura la possibilité de modifier certaines informations présentes sur sa "fiche élève" visible par le professeur, afin de conserver ses données personnelles à jour. (Les informations de base présentes sur la fiche étant ajoutées dans la db lors de l'inscription de l'élève).<br><br>
