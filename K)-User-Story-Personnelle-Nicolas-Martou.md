@@ -29,8 +29,6 @@ Dans le cadre de cette US, l'API ira demander les informations au serveur afin q
 Cette page est accessible via un bouton, nommé "profil", se situant dans la barre de navigation du site.
 
 ## Maquettes
-## Champs utilisés
-## API et Lien utilisés
 ## En cas de réussite
 Toutes les informations présentes sur la personne concernée dans la base de données sont visibles sur la page (les informations plus sensibles sont en partie cachées, par exemple le mot de passe ou encore l'adresse mail). Seul l'utilisateur concerné ou l'administrateur (professeur) ont accès aux informations.
 
