@@ -36,3 +36,4 @@ Cette page est accessible via un bouton, nommé "profil", se situant dans la bar
 Toutes les informations présentes sur la personne concernée dans la base de données sont visibles sur la page (les informations plus sensibles sont en partie cachées, par exemple le mot de passe ou encore l'adresse mail). Seul l'utilisateur concerné ou l'administrateur (professeur) ont accès aux informations.
 
 ## En cas d'échec
+En cas d'échec, soit la personne est redirigée vers une page d'erreur "404" soit il reçois un message sur la page pour indiquer d'où pourrait provenir le problème.
