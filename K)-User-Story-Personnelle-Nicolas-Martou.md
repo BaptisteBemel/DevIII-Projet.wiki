@@ -29,7 +29,7 @@ Dans le cadre de cette US, l'API ira demander les informations au serveur afin q
 Cette page est accessible via un bouton, nommé "profil", se situant dans la barre de navigation du site.
 
 ## Maquettes
-![1ereMaquette]()
+![](file:///C:/Users/Nicolas/OneDrive%20-%20EPHEC%20asbl/2T%20-%20Q2/Dev%20III/Projet/Vue_user_profile.png)
 ![2emeMaquette]()
 ## En cas de réussite
 Toutes les informations présentes sur la personne concernée dans la base de données sont visibles sur la page (les informations plus sensibles sont en partie cachées, par exemple le mot de passe ou encore l'adresse mail). Seul l'utilisateur concerné ou l'administrateur (professeur) ont accès aux informations.
