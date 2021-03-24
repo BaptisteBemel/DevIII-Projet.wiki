@@ -12,7 +12,9 @@
 ## Critères d'acceptation
 
 •L'utilisateur doit avoir le rôle "élève" pour avoir accès au bouton qui redirige vers la page de prise de rendez-vous
+
 •Le compte de l'utilisateur "élève" doit avoir toutes les informations requises telles que l'adresse ou la/les matières de celui-ci
+
 •La page doit pouvoir interagir avec la base de données. Elle doit pouvoir envoyer et récupérer des données sur la base de donnée.
 
 ## Explication US
@@ -20,8 +22,11 @@ Cette US permet aux utilisateurs connectés avec un rôle "élève" de choisir u
 
 ## Prérequis
 •Les informations de l'élève doivent être à jour et lors du choix de l'horaire, l'élève doit choisir la matière du cours d'après les matières de son profil
+
 •US 4 concernant la disponibilité de rendez-vous doit être terminée et fonctionnelle
+
 •La base de données doit être opérationnelle
+
 •L'utilisateur doit avoir accès à son calendrier
 
 ## Emplacement
