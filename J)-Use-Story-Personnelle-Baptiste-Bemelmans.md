@@ -7,7 +7,7 @@
 | Nicolas|  7      | Création profil élève|
 | Louis |  10      | Modification Profil |
 
-## Baptiste - US 5 - Prise de rendez-vous
+## Baptiste - US 5 - En tant qu'étudiant, je souhaite pouvoir sélectionner une plage horaire disponible afin de prendre rendez-vous avec le professeur.
 
 ## Critères d'acceptation
 
