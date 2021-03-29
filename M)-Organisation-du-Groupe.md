@@ -12,4 +12,4 @@ Nous réalisons une entrevue avec notre professeur chaque mercredi durant laquel
 Je n'ai pas réellement de critiques à donner sur l'organisation du groupe, si ce n'est que nous devrions nous fixer un jour par semaine, autre que le mercredi, pour nous mettre d'accord sur certains points et réaliser certains points de coaching ensemble.
 
 ## Louis Carlier
-Concernant l'organisation du groupe, je pense que nous devrions fixer un rendez-vous après les coachings du mercredi afin de faire un "plan de travail" pour la semaine qui suit afin de mieux répartir les tâches, d'être plus efficace et de ne pas perdre de temps en travaillant sur les mêmes points du projet.
+Concernant l'organisation du groupe, je pense que nous devrions fixer un rendez-vous après les coachings du mercredi afin de faire un "plan de travail" pour la semaine qui suit dans le but de mieux répartir les tâches, d'être plus efficace et de ne pas perdre de temps en travaillant sur les mêmes points du projet.
