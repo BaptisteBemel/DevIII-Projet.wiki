@@ -1,3 +1,8 @@
+## Symfony 
+* [Les quatre épisodes de cette playlist](https://www.youtube.com/watch?v=UTusmVpwJXo&t=755s&ab_channel=LiorCHAMLA)
+* [Documentations officielles Symfony](https://symfony.com/doc/current/index.html)
+* [LesJeudis](https://blog.lesjeudis.com/pourquoi-choisir-symfony-pour-un-projet-web)
+
 ## React
 <a href="https://www.youtube.com/watch?v=YnUA5Srm_gw">Youtube</a>, Tutoriel de stockage de données dans la page HTML, consulté le 23/03/2021
 
@@ -7,10 +12,32 @@
 
 <a href="https://openclassrooms.com/fr/courses/4664381-realisez-une-application-web-avec-react-js/4664388-decouvrez-lutilite-et-les-concepts-cles-de-react">OpenClasserooms</a>, Tutoriel sur React, consulté le 23/03/2021
 
+* [Premiers épisodes de cette playlist](https://www.youtube.com/watch?v=V8G0ILBE-Ok&list=RDCMUCj_iGliGCkLcHSZ8eqVNPDQ&index=2&ab_channel=Grafikart.fr)
+* [ASCEO](https://www.acseo.fr/6-raisons-daimer-reactjs)
+* [Codeinwp](https://www.codeinwp.com/blog/angular-vs-vue-vs-react/)
+* [Jean Galea](https://jeangalea.com/angular-vs-react-vs-vue/)
+* [Medium](https://medium.com/swlh/angular-vs-react-vs-vue-802a7c5f7e50)
+
 ## PHP
 <a href="https://www.youtube.com/watch?v=uTihODmeRns">Youtube</a>, tutoriel de formulaire d'inscription en PHP, consulté le 23/03/2021
 
 <a href="https://openclassrooms.com/fr/courses/918836-concevez-votre-site-web-avec-php-et-mysql/4237646-decouvrez-le-fonctionnement-dun-site-ecrit-en-php">OpenClassrooms</a>, apprentissage de PHP avec MySQL, consulté le 23/03/2021
 
 <a href="https://openclassrooms.com/fr/courses/5489656-construisez-un-site-web-a-l-aide-du-framework-symfony-4/5489663-realisez-votre-premiere-page">OpenClasserooms</a>, Tutoriel sur Symfony, consulté le 23/03/2021
+
+* [ApcPedagogie](https://apcpedagogie.com/pourquoi-utiliser-php/)
+
+## Vue
+* [Codeinwp](https://www.codeinwp.com/blog/angular-vs-vue-vs-react/)
+* [Jean Galea](https://jeangalea.com/angular-vs-react-vs-vue/)
+* [Medium](https://medium.com/swlh/angular-vs-react-vs-vue-802a7c5f7e50)
+
+## Angular
+* [Codeinwp](https://www.codeinwp.com/blog/angular-vs-vue-vs-react/)
+* [Jean Galea](https://jeangalea.com/angular-vs-react-vs-vue/)
+* [Medium](https://medium.com/swlh/angular-vs-react-vs-vue-802a7c5f7e50)
+
+## Material-UI (Boostrap)
+* [UX Planet](https://uxplanet.org/material-ui-vs-bootstrap-a-detailed-comparison-8fc9151db5ed)
+* [Ryte](https://uxplanet.org/material-ui-vs-bootstrap-a-detailed-comparison-8fc9151db5ed)
 
