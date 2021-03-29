@@ -4,7 +4,7 @@
 
 # User Stories
 * [Backlog](https://github.com/BaptisteBemel/DevIII-Projet/wiki/C)
-* [US Perso Arthur Schamroth](https://github.com/BaptisteBemel/DevIII-Projet/wiki/I)-User-Story-Personnelle-Arthur-Schamroth)
+* [US Perso Arthur Schamroth](https://github.com/BaptisteBemel/DevIII-Projet/wiki/User-Story-Personnelle-Arthur-Schamroth)
 * [US Perso Louis Carlier](https://github.com/BaptisteBemel/DevIII-Projet/wiki/L)
 * [US Perso Baptiste Bemelmans](https://github.com/BaptisteBemel/DevIII-Projet/wiki/J)
 * [US Perso Nicolas Martou](https://github.com/BaptisteBemel/DevIII-Projet/wiki/K)
