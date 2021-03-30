@@ -8,7 +8,8 @@
 | Louis |  10      | Modification Profil |
 
 
-# Arthur - US 4 - Disponibilité de rendez-vous. 
+# Arthur - US 4 - En tant que professeur, je souhaite pouvoir donner mes disponibilités du mois afin de permettre la prise de rendez-vous pour les élèves.
+
 
 ## Explication US
 Cette US permettra au professeur de donner ces disponibilités d'horaire aux élèves. Pour ce faire, il faudra implémenter une page uniquement disponible au professeur sur laquelle celui-ci retrouvera un calendrier via lequel il pourra sélectionner ces disponibilités. <br>
