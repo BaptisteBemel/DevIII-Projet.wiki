@@ -18,6 +18,7 @@
 * [Organisation Groupe](https://github.com/BaptisteBemel/DevIII-Projet/wiki/Organisation-du-Groupe)
 * [Sources](https://github.com/BaptisteBemel/DevIII-Projet/wiki/Sources)
 * [Outils utilisés pour liaison GitHub et utilisation](https://github.com/BaptisteBemel/DevIII-Projet/wiki/Outils-utilis%C3%A9s-pour-liaison-GitHub-et-utilisation)
+* [Linter](https://github.com/BaptisteBemel/DevIII-Projet/wiki/Linter)
 
 # API
 * [Présentation API](https://github.com/BaptisteBemel/DevIII-Projet/wiki/API-du-Projet)
