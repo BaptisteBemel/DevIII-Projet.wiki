@@ -47,4 +47,7 @@ La barre de navigation sera disponible à tout moment.
 Toutes les informations présentes sur la personne concernée dans la base de données sont visibles sur la page (les informations plus sensibles sont en partie cachées, par exemple le mot de passe ou encore l'adresse mail). Seul l'utilisateur concerné ou l'administrateur (professeur) ont accès aux informations.
 
 ## En cas d'échec
-En cas d'échec, soit la personne est redirigée vers une page d'erreur "404" soit il reçois un message sur la page pour indiquer d'où pourrait provenir le problème.
+En cas d'échec, soit la personne est redirigée vers une page d'erreur "404" dans le cas où le serveur ne serait plus disponible ou une erreur des développeurs a été mise en place lors de la dernière mise à jour du site. Soit, il reçoit un message d'alerte disant que la personne n'as pas le droit d'accès à la page car n'étant pas l'élève recherché.
+
+## API et liens
+Symfony gère l'API de recherche des informations liés à la personne.
