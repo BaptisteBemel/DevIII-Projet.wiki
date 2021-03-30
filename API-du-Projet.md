@@ -1,5 +1,5 @@
 # 1) Présentation de l'API
-Notre API sera grandement tournée vers l'utilisation de la base de données, elle sera le point central entre notre site et l'utilisation de celle-ci. Elle sera composée par les différents points listés ci-dessous.<br><br><br>
+Pour notre API, nous avons choisi symfony, car nous utilisons déjà ce framework pour le développement de notre site web et que celui-ci prend également en charge toutes les interactions avec la base de données dont nous avons besoin pour le création de notre API.<br><br>
 
 # 2) Règles de nommage pour notre API.
 ## snake_case
