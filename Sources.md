@@ -41,3 +41,6 @@
 * [UX Planet](https://uxplanet.org/material-ui-vs-bootstrap-a-detailed-comparison-8fc9151db5ed)
 * [Ryte](https://uxplanet.org/material-ui-vs-bootstrap-a-detailed-comparison-8fc9151db5ed)
 
+## API
+* [Octo](https://blog.octo.com/designer-une-api-rest/)
+* [Moodle](https://moodle.ephec.be/mod/page/view.php?id=142103)
