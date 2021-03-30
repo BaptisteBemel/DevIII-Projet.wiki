@@ -1,0 +1,2 @@
+# Outil utilisé
+Pour le Linter de notre projet, nous avons décidé d'utiliser les correcteurs implémentés de base à nos éditeurs de texte. En complément à cela, nous utilisons également l'extension Kite, qui est un vérificateur de syntaxe poussé et qui permet également une auto-implémentation de grande qualité.
