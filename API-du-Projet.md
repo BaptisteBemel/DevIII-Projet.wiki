@@ -14,28 +14,28 @@ Les paramètres sont les différents éléments remplis lors du formulaire par l
 ## 3.2) login : Permet la connexion des différents utilisateurs au site.
 Les paramètres sont l'identifiant et le mot de passe entrés par l'utilisateur dans le formulaire de connexion. Si ceux-ci sont déjà enregistrés et que le mot de passe proposé est identique à celui-ci enregistré, la connexion sera autorisée. Ces données seront envoyées sous format JSON.
 
-## 3.3) modif_user : Permet aux élèves inscrits de modifier leurs "fiches" visibles par le professeur. 
+## 3.3) modification_user : Permet aux élèves inscrits de modifier leurs "fiches" visibles par le professeur. 
 Les paramètres sont les nouvelles données modifiées par l'élève dans le formulaire de modification. Ces nouvelles données seront envoyés sous format JSON.
 
-## 3.4) lister_user : Permet au professeur d'avoir accès à une liste de ses différents élèves.
+## 3.4) users : Permet au professeur d'avoir accès à une liste de ses différents élèves.
 Pas de paramètres utilisés. Les réponses envoyées par la base de données seront au format JSON. 
 
-## 3.5) afficher_dispo : Permet aux utilisateurs d'avoir accès aux différents disponibilités du professeur.
+## 3.5) dispos : Permet aux utilisateurs d'avoir accès aux différents disponibilités du professeur.
 Pas de paramètres utilisés. Les réponses envoyées par la base de données seront au format JSON. 
 
-## 3.6) proposer_dispo : Permet au professeur de donner ces possibilités pour les prises de rendez-vous.
+## 3.6) ajout_dispos : Permet au professeur de donner ces possibilités pour les prises de rendez-vous.
 Le/les paramètre(s) sera/seront les dates proposées par le professeur dans un formulaire. Lors de l'enregistrement de ces disponibilités dans la base de données, celles-ci seront complétés par une colonne "disponible" qui sera fixée à True par défaut et qui passera à False lorsqu'un élève prendra cette plage horaire (voir prochain point). Ces différentes données seront envoyées au format JSON. 
 
-## 3.7) prendre_dispo : Permet aux élèves de prendre une plage horaire proposée par le professeur. 
+## 3.7) prise_dispo : Permet aux élèves de prendre une plage horaire proposée par le professeur. 
 Le/les paramètres utilisé(s) est/sont la/les date(s) choisie(s) par l'élève dans un formulaire de prise de rendez-vous. Lorsqu'un élève sélectionnera une date proposée par le professeur, la disponibilité de celle-ci dans la base de données passera à False.
 
-## 3.8) afficher_messages : Permet aux utilisateurs d'afficher l'ensemble de leur messages.
+## 3.8) messages : Permet aux utilisateurs d'afficher l'ensemble de leur messages.
 Le paramètre utilisé est l'identifiant de l'utilisateur. La base de données enverra l'ensemble des messages correspondant à l'identifiant de l'utilisateur. Les données seront envoyées par la base de données au format JSON. 
 
-## 3.9) envoyer_messages : Permet aux utilisateurs d'envoyer des messages à d'autres utilisateurs.
+## 3.9) envoi_messages : Permet aux utilisateurs d'envoyer des messages à d'autres utilisateurs.
 Les paramètres utilisés sont l'identifiant cible ainsi que le message entrés par la source. Le message ira s'ajouter à ceux de la cible dans la base de données. Les données envoyées seront au format JSON.
 
-## 3.10) supprimer_messages : Permet aux utilisateurs de supprimer des messages.
+## 3.10) del_messages : Permet aux utilisateurs de supprimer des messages.
 Les paramètres utilisés seront l'identifiant de l'utilisateur ainsi que les messages qu'ils désire supprimer. Ceux-ci seront directement supprimés de la base de données. Les données envoyées seront au format JSON. 
 
 ## 3.11) ajout_faq : Permet au professeur d'ajouter une question - réponse à la zone FAQ de sa page vitrine.
