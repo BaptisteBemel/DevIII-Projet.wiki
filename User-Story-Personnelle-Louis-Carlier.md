@@ -7,7 +7,9 @@
 | Nicolas|  7      | Création profil élève|
 | Louis |  10      | Modification Profil |
 
-# Louis - US 10 - Modification Profil
+# Louis - US 10 - En tant qu'étudiant, je souhaite pouvoir modifier certaines informations de mon compte afin de conserver mes données personnelles à jour.
+
+
 
 ## Explication US
 Avec cette US, chaque étudiant inscrit et ayant donc un compte enregistré dans la base de données aura la possibilité de modifier certaines informations présentes sur sa "fiche élève" visible par le professeur, afin de conserver ses données personnelles à jour. (Les informations de base présentes sur la fiche étant ajoutées dans la db lors de l'inscription de l'élève).<br><br>
