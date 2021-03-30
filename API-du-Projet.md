@@ -8,10 +8,10 @@ Pour notre API, nous avons décidé d'utiliser la méthode de nommage "snake_cas
 
 <br><br>
 # 3) Listing des implémentation dans l'API.
-## 3.1) user_inscription : Permet l'inscription des différents utilisateurs dans la Base de données.
+## 3.1) register : Permet l'inscription des différents utilisateurs dans la Base de données.
 Les paramètres sont les différents éléments remplis lors du formulaire par l'utilisateur lors de son inscription. Ces données seront envoyées sous format JSON.
 
-## 3.2) user_connexion : Permet la connexion des différents utilisateurs au site.
+## 3.2) login : Permet la connexion des différents utilisateurs au site.
 Les paramètres sont l'identifiant et le mot de passe entrés par l'utilisateur dans le formulaire de connexion. Si ceux-ci sont déjà enregistrés et que le mot de passe proposé est identique à celui-ci enregistré, la connexion sera autorisée. Ces données seront envoyées sous format JSON.
 
 ## 3.3) modif_user : Permet aux élèves inscrits de modifier leurs "fiches" visibles par le professeur. 
