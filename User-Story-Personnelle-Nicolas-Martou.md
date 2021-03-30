@@ -38,6 +38,11 @@ Cette page est accessible via un bouton, nommé "Profil", se situant dans la bar
 
 ![1ereMaquette](https://media.discordapp.net/attachments/806146443361779777/824202909003546624/Vue_user_profile.png?width=805&height=440)
 ![2emeMaquette](https://media.discordapp.net/attachments/806146443361779777/824202897822449684/vue_admin_profile.png?width=805&height=440)
+
+## Champs disponibles
+Différentes informations devront venir de la base de données. Elles sont : le pseudo, le nom, le prénom, l'adresse mail, le mot de passe (caché), l'adresse, année d'étude (et la matière), sexe, l'âge.
+La barre de navigation sera disponible à tout moment.
+
 ## En cas de réussite
 Toutes les informations présentes sur la personne concernée dans la base de données sont visibles sur la page (les informations plus sensibles sont en partie cachées, par exemple le mot de passe ou encore l'adresse mail). Seul l'utilisateur concerné ou l'administrateur (professeur) ont accès aux informations.
 
