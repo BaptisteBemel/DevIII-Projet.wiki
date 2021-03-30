@@ -25,7 +25,7 @@ Dans le cadre de cette US, l'API ira demander les informations au serveur afin q
 - Les comptes utilisateurs et administrateur doivent être créés
 
 ## Emplacement
-Cette page est accessible via un bouton, nommé "Profile", se situant dans la barre de navigation du site.
+Cette page est accessible via un bouton, nommé "Profil", se situant dans la barre de navigation du site.
 
 ## Maquettes
 
