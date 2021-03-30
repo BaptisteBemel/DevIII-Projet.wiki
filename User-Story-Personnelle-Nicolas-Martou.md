@@ -12,6 +12,13 @@
 Cette US mets en place une page qui prend toutes les données relatives à un élève (utilisateur) du site et les affiches. Ces informations seront visibles d'une certaine manière en fonction du publique qui la regardera.<br>
 Dans le cadre de cette US, l'API ira demander les informations au serveur afin qu'il renvoie les données à afficher lors du chargement du profil correspondant. Un bouton présent près de l'adresse permet la redirection vers l'application Google Maps en fonction du support (smartphone, ordinateur).
 
+## Scénarios
+<h3>Premier scénario</h3>
+L'étudiant arrive sur la page et voit toutes ses données personnels (avec le mot de passe caché).
+
+<h3>Second scénario</h3>
+Le professeur voit la page avec les informations lui étant utile avec un bouton qui redirige vers l'application ou la page internet de Google Maps avec l'adresse déjà encodée.
+
 ## Critères d'acceptation
 - Le profil d'un élève est accessible uniquement par lui-même et le professeur.
 
