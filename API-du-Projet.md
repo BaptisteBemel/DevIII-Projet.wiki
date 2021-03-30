@@ -3,7 +3,7 @@ Notre API sera grandement tournée vers l'utilisation de la base de données, el
 
 # 2) Règles de nommage pour notre API.
 ## snake_case
-Pour notre API, nous avons décidé d'utiliser la méthode de nommage "snake_case" car il existe très peu de contextes dans lesquels elle est incompatible.<br>cette méthode se caractérise par le fait que les mots soent séparé par un underscore « _ ».
+Pour notre API, nous avons décidé d'utiliser la méthode de nommage "snake_case" car il existe très peu de contextes dans lesquels elle est incompatible.<br>Cette méthode se caractérise par le fait que les mots soent séparé par un underscore « _ ».
 
 
 <br><br>
