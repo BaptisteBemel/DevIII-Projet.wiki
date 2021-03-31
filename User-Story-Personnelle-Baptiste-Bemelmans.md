@@ -14,17 +14,23 @@ Cette US permet aux utilisateurs connectés avec un rôle "élève" de choisir u
 
 ## Scénarios
 
-### Scénario 1 : L'utilisateur n'a pas le rôle élève. Il n'a pas accès au bouton pour s'inscrire à des cours sur son calendrier.
+### Scénario 1 : L'utilisateur n'est pas élève
+L'utilisateur n'a pas le rôle élève. Il n'a pas accès au bouton pour s'inscrire à des cours sur son calendrier.
 
-### Scénario 2 : L'utilisateur élève accède à la page avec les plages horaires disponibles. La page fait une requête à la base de données via une API afin de récupérer ces plages et les cours de l'élève mais plus aucune n'est disponible. Un message lui indique qu'aucune plage n'est accessible pour le moment.
+### Scénario 2 : Aucune plage horaire disponible
+L'utilisateur élève accède à la page avec les plages horaires disponibles. La page fait une requête à la base de données via une API afin de récupérer ces plages et les cours de l'élève mais plus aucune n'est disponible. Un message lui indique qu'aucune plage n'est accessible pour le moment.
 
-### Scénario 3 : L'utilisateur élève accède à la page avec les plages horaires disponibles. La page fait une requête à la base de données via une API afin de récupérer ces plages, les cours de l'élève et affiche les choix sous forme de menu. Il en sélectionne plusieurs, plus que le nombre maximal choisi par le professeur. L'élève reçoit un message lui indiquant que la manipulation n'est pas possible car le choix de plages horaires est limité à x plages.
+### Scénario 3 : Trop de plages horaires
+L'utilisateur élève accède à la page avec les plages horaires disponibles. La page fait une requête à la base de données via une API afin de récupérer ces plages, les cours de l'élève et affiche les choix sous forme de menu. Il en sélectionne plusieurs, plus que le nombre maximal choisi par le professeur. L'élève reçoit un message lui indiquant que la manipulation n'est pas possible car le choix de plages horaires est limité à x plages.
 
-### Scénario 4 : L'utilisateur élève accède à la page avec les plages horaires disponibles. La page fait une requête à la base de données via une API afin de récupérer ces plages, les cours de l'élève et affiche les choix sous forme de menu. Il sélectionne un nombre correct de plages horaires mais oublie de choisir la matière des cours. En confirmant son choix via le bouton de confirmation, il reçoit un message d'erreur lui indiquant qu'il n'a pas choisi de matière de cours.
+### Scénario 4 : Oubli du choix de la matière du cours
+L'utilisateur élève accède à la page avec les plages horaires disponibles. La page fait une requête à la base de données via une API afin de récupérer ces plages, les cours de l'élève et affiche les choix sous forme de menu. Il sélectionne un nombre correct de plages horaires mais oublie de choisir la matière des cours. En confirmant son choix via le bouton de confirmation, il reçoit un message d'erreur lui indiquant qu'il n'a pas choisi de matière de cours.
 
-### Scénario 5 : L'utilisateur élève accède à la page avec les plages horaires disponibles. La page fait une requête à la base de données via une API afin de récupérer ces plages, les cours de l'élève et affiche les choix sous forme de menu. Il sélectionne un nombre correct de plages horaires et la ou les matières de ces cours mais pendant qu'il faisait son choix, un autre utilisateur a choisi des plages horaires qu'aurait choisi cet utilisateur. En confirmant son choix via le bouton de confirmation, il reçoit un message d'erreur lui indiquant qu'une ou plusieurs de plages horaires choisies n'est plus disponibles.
+### Scénario 5 : Plages horaires choisies plus disponibles
+ L'utilisateur élève accède à la page avec les plages horaires disponibles. La page fait une requête à la base de données via une API afin de récupérer ces plages, les cours de l'élève et affiche les choix sous forme de menu. Il sélectionne un nombre correct de plages horaires et la ou les matières de ces cours mais pendant qu'il faisait son choix, un autre utilisateur a choisi des plages horaires qu'aurait choisi cet utilisateur. En confirmant son choix via le bouton de confirmation, il reçoit un message d'erreur lui indiquant qu'une ou plusieurs de plages horaires choisies n'est plus disponibles.
 
-### Scénario 6 : L'utilisateur élève accède à la page avec les plages horaires disponibles. La page fait une requête à la base de données via une API afin de récupérer ces plages, les cours de l'élève et affiche les choix sous forme de menu. Il sélectionne un nombre correct de plages horaires et la ou les matières de ces cours. Il confirme son choix via le bouton de confirmation et reçoit un message lui indiquant que son choix a bien été pris en compte. La page envoie ces informations à la base de données via l'API liée afin d'ajouter ces cours sur les horaires de l'étudiant concerné et du professeur avec les informations relatives. Les plages horaires choisies ne font plus partie des choix de plages horaires disponibles.
+### Scénario 6 : Réussite
+L'utilisateur élève accède à la page avec les plages horaires disponibles. La page fait une requête à la base de données via une API afin de récupérer ces plages, les cours de l'élève et affiche les choix sous forme de menu. Il sélectionne un nombre correct de plages horaires et la ou les matières de ces cours. Il confirme son choix via le bouton de confirmation et reçoit un message lui indiquant que son choix a bien été pris en compte. La page envoie ces informations à la base de données via l'API liée afin d'ajouter ces cours sur les horaires de l'étudiant concerné et du professeur avec les informations relatives. Les plages horaires choisies ne font plus partie des choix de plages horaires disponibles.
 
 ## Critères d'acceptation
 
