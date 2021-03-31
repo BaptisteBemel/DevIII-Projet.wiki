@@ -13,3 +13,6 @@ Je n'ai pas réellement de critiques à donner sur l'organisation du groupe, si 
 
 ## Louis Carlier
 Concernant l'organisation du groupe, je pense que nous devrions fixer un rendez-vous après les coachings du mercredi afin de faire un "plan de travail" pour la semaine qui suit dans le but de mieux répartir les tâches, d'être plus efficace et de ne pas perdre de temps en travaillant sur les mêmes points du projet.
+
+## Nicolas Martou
+Je pense que ce sont les cours, en général, qui nous ralentissent dans la réalisation des différents projets. Je pense donc qu'une accélération sera de mise durant les congés de Pâques et l'imposition d'un rendez-vous hebdomadaire sera utile à notre organisation générale si l'on veut atteindre nos objectifs. 
