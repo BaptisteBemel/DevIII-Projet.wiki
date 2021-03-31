@@ -17,4 +17,4 @@ Concernant l'organisation du groupe, je pense que nous devrions fixer un rendez-
 ## Nicolas Martou
 Je trouve l'entente assez bonne dans le groupe, ce qui apporte un "plus", mais aussi une grande motivation générale sur le(s) projet(s).
 
-Je pense que ce sont les cours, en général, qui nous ralentissent dans la réalisation des différents projets. Je pense donc qu'une accélération sera de mise durant les congés de Pâques et l'imposition d'un rendez-vous hebdomadaire sera utile à notre organisation générale si l'on veut atteindre nos objectifs. 
+Je pense que ce sont les cours, en général, qui nous ralentissent dans la réalisation des différents projets. Je pense donc qu'une accélération sera de mise durant les congés de Pâques et l'imposition d'un rendez-vous hebdomadaire orale sera utile à notre organisation générale si l'on veut atteindre nos objectifs. 
