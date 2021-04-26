@@ -12,6 +12,8 @@
 
 <a href="https://openclassrooms.com/fr/courses/4664381-realisez-une-application-web-avec-react-js/4664388-decouvrez-lutilite-et-les-concepts-cles-de-react">OpenClasserooms</a>, Tutoriel sur React, consulté le 23/03/2021
 
+<a href="https://www.youtube.com/playlist?list=PLKgdkWe819ixRoJMWqQpebmUkqKaiTMBl">Youtube</a>, Tutoriel d'utilisation de React avec Symfony, consulté le 26/04/2021
+
 * [Premiers épisodes de cette playlist](https://www.youtube.com/watch?v=V8G0ILBE-Ok&list=RDCMUCj_iGliGCkLcHSZ8eqVNPDQ&index=2&ab_channel=Grafikart.fr)
 * [ASCEO](https://www.acseo.fr/6-raisons-daimer-reactjs)
 * [Codeinwp](https://www.codeinwp.com/blog/angular-vs-vue-vs-react/)
