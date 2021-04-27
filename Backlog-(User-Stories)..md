@@ -9,9 +9,9 @@ En tant qu'utilisateur non-inscrit, je souhaite pouvoir accéder à une page vit
 
 La page vitrine est la toute première page web qui apparaît aux yeux de n'importe quel  utilisateur (index). Elle regroupe toutes les informations liées au professeur.
 ## US2) Inscription
-En tant qu'utilisateur non connecté, je souhaite pouvoir fournir, lors de mon inscription, mon nom, mon prénom, mon adresse mail et mon adresse afin de faciliter les échanges avec le professeur.
+En tant qu'utilisateur non connecté, je souhaite pouvoir fournir, lors de mon inscription, mon nom, mon prénom, mon adresse mail et mon adresse afin de faciliter les échanges avec le professeur.<br>
+La page d'inscription permet l'entrée de données dans le serveur afin de pouvoir devenir un étudiant inscrit au site. Cela permet l'accès aux différentes fonctionnalités du site en temps qu'étudiant inscrit.<br>
 
-La page d'inscription permet l'entrée de données dans le serveur afin de pouvoir devenir un étudiant inscrit au site. Cela permet l'accès aux différentes fonctionnalités du site en temps qu'étudiant inscrit.
 ## US3) Connexion
 En tant qu'étudiant, je souhaite pouvoir me connecter avec mes identifiants créés lors de l'inscription afin d'accéder à mon interface dédiée.
 
