@@ -24,6 +24,7 @@
 ## Avantages Material-UI .
 * Fonctionnalités semblables à Boostrap.
 * Material-UI essentiellement dédié à React (meilleure optimisation). 
+* Utilisation semblable à Boostrap.
 
 ## Sources 
 * Workshop du 10/03 concernant Boostrap
