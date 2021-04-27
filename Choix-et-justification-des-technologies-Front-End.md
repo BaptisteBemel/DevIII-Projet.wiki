@@ -19,12 +19,12 @@
 * [Jean Galea](https://jeangalea.com/angular-vs-react-vs-vue/)
 * [Medium](https://medium.com/swlh/angular-vs-react-vs-vue-802a7c5f7e50)
 
-# Material-UI
+# Boostrap
 
 ## Avantages Material-UI .
-* Fonctionnalités semblables à Boostrap.
-* Material-UI essentiellement dédié à React (meilleure optimisation). 
-* Utilisation semblable à Boostrap.
+* Fonctionnalités simples à mettre en place.
+* Grand choix de CSS disponibles.
+* Fonctionnement simple avec Symfony.
 
 ## Sources 
 * Workshop du 10/03 concernant Boostrap
