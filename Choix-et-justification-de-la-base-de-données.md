@@ -9,6 +9,7 @@ Mais finalement, nous avons choisi MySQL pour sa longévité et sa grande popula
 
 ## Mise en place 
 Dans l'attente des résolution des problèmes concernant nos VPS, nous avons décidé de placer notre base de données sur un serveur afin que nous puissions tous y accéder assez simplement.<br>
+Nous avons finalement décidé de conserver cette configuration concernant la base de données.
 
 ## Sources 
 * [guru99](https://www.guru99.com/mariadb-vs-mysql.html#:~:text=KEY%20DIFFERENCE,MySQL%20has%20lesser%20storage%20engines.&text=MariaDB%20is%20Open%20Source%20whereas,MariaDB%20is%20faster%20than%20MySQL.)
