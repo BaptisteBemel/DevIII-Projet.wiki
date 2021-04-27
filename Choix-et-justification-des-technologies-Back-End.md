@@ -12,7 +12,7 @@
 ## Avantages de Symfony
 * **Très bonne documentation.**
 * **Bon rapport entre Performance et facilité d'utilisation.**
-* **L'ensemble de composants logiciels / librairies qu'il regroupe permet de facilité le développement d'application web.**
+* **L'ensemble de composants logiciels / librairies qu'il regroupe permet de faciliter le développement d'application web.**
 * **Flexibilité** : Symfony est un framework complétement configurable. Son architecture orientée Service facilite la construction de projets évolutifs.
 * **Débogage** : Symfony est livré avec une puissante barre d’outils de débogage.
 
