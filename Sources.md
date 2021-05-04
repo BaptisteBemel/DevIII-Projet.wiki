@@ -2,6 +2,7 @@
 * [Les quatre épisodes de cette playlist](https://www.youtube.com/watch?v=UTusmVpwJXo&t=755s&ab_channel=LiorCHAMLA)
 * [Documentations officielles Symfony](https://symfony.com/doc/current/index.html)
 * [LesJeudis](https://blog.lesjeudis.com/pourquoi-choisir-symfony-pour-un-projet-web)
+<a href="https://stackoverflow.com/questions/17125863/symfony-doctrine-datetime-as-primary-key">StackOverflow</a>, Résolution d'un problème de conversion, consulté le 04/05/2021
 
 ## React
 <a href="https://www.youtube.com/watch?v=YnUA5Srm_gw">Youtube</a>, Tutoriel de stockage de données dans la page HTML, consulté le 23/03/2021
