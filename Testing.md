@@ -6,7 +6,10 @@ Cette extension a pour objectif d'agir comme un driver coverage et sans elle, ce
 # Réalisation des tests
 
 ## Test d'intégration/unitaire
-Dans un premier temps, nous avons décidé de réaliser des tests d'unité, c'est-à-dire que nous avons vérifié que les créations de nouveaux utilisateurs ne pouvaient pas avoir lieu si les données entrées dans le formulaire d'inscription, qu'ils ne pouvaient pas modifier leurs informations avec de mauvaises entrées. 
+Dans un premier temps, nous avons décidé de réaliser des tests d'unité, c'est-à-dire que nous avons vérifié que les créations de nouveaux utilisateurs ne pouvaient pas avoir lieu si les données entrées dans le formulaire d'inscription, qu'ils ne pouvaient pas modifier leurs informations avec de mauvaises entrées. <br>
+Pour entre plus dans le détail, nous avons vérifié le bon fonctionnement des champs utilisés pour l'entité "User", si celui-ci entre un chiffre dans son prénom par exemple, une erreur doit avoir lieu, s'il entre une adresse comportant à peine trois mots une erreur, de même qu'un mauvais mot de passe, ... la majorité des tests concernant cette unité ont été réalisés.<br>
+Ensuite nous avons également testé la simple réponse de page du site, comme par exemple l'envoi d'une requête GET à la page d'accueil qui se déroule sans problème, la présence de certains champs dans certaines pages, ... .
 
 ## Test End 2 End  
-Nous avons réalisé les test End 2 End en parallèle des tests d'intégration, c'est-à-dire que nous avons vérifié les bonnes redirections après les inscriptions, les connexions, les modifications de profil, ... . Nous nous sommes ainsi placés dans la peau d'un utilisateur lambda et avons vérifié que tout fonctionnait correctement.  
+Nous avons réalisé les test End 2 End en parallèle des tests d'intégration, c'est-à-dire que nous avons vérifié les bonnes redirections après les inscriptions, les connexions, les modifications de profil, ... . Nous nous sommes ainsi placés dans la peau d'un utilisateur lambda et avons vérifié que tout fonctionnait correctement. <br>
+Nous avons par exemple vérifié le bon fonctionnement de la redirection avec message d'erreur lors d'une mauvaise connexion, avec bonne connexion, lors d'une modification de profil, ... .
