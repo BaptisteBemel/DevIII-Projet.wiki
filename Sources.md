@@ -17,9 +17,9 @@
 * [Medium](https://medium.com/swlh/angular-vs-react-vs-vue-802a7c5f7e50)
 
 ## PHP
-*<a href="https://www.youtube.com/watch?v=uTihODmeRns">Youtube</a>, tutoriel de formulaire d'inscription en PHP, consulté le 23/03/2021
-*<a href="https://openclassrooms.com/fr/courses/918836-concevez-votre-site-web-avec-php-et-mysql/4237646-decouvrez-le-fonctionnement-dun-site-ecrit-en-php">OpenClassrooms</a>, apprentissage de PHP avec MySQL, consulté le 23/03/2021
-*<a href="https://openclassrooms.com/fr/courses/5489656-construisez-un-site-web-a-l-aide-du-framework-symfony-4/5489663-realisez-votre-premiere-page">OpenClasserooms</a>, Tutoriel sur Symfony, consulté le 23/03/2021
+* <a href="https://www.youtube.com/watch?v=uTihODmeRns">Youtube</a>, tutoriel de formulaire d'inscription en PHP, consulté le 23/03/2021
+* <a href="https://openclassrooms.com/fr/courses/918836-concevez-votre-site-web-avec-php-et-mysql/4237646-decouvrez-le-fonctionnement-dun-site-ecrit-en-php">OpenClassrooms</a>, apprentissage de PHP avec MySQL, consulté le 23/03/2021
+* <a href="https://openclassrooms.com/fr/courses/5489656-construisez-un-site-web-a-l-aide-du-framework-symfony-4/5489663-realisez-votre-premiere-page">OpenClasserooms</a>, Tutoriel sur Symfony, consulté le 23/03/2021
 * [ApcPedagogie](https://apcpedagogie.com/pourquoi-utiliser-php/)
 
 ## Vue
