@@ -5,16 +5,11 @@
 * <a href="https://stackoverflow.com/questions/17125863/symfony-doctrine-datetime-as-primary-key">StackOverflow</a>, Résolution d'un problème de conversion, consulté le 04/05/2021
 
 ## React
-<a href="https://www.youtube.com/watch?v=YnUA5Srm_gw">Youtube</a>, Tutoriel de stockage de données dans la page HTML, consulté le 23/03/2021
-
-<a href="https://www.youtube.com/watch?v=DrQq-Pu_5iM">Youtube</a>, Tutoriel d'utilisation de React sur un ancien site en PHP, consulté le 23/03/2021
-
-<a href="https://www.youtube.com/watch?v=UTusmVpwJXo&t=1362s">Youtube</a>, Tutoriel rapide de la compréhension et l'utilisation de React, consulté le 23/03/2021
-
-<a href="https://openclassrooms.com/fr/courses/4664381-realisez-une-application-web-avec-react-js/4664388-decouvrez-lutilite-et-les-concepts-cles-de-react">OpenClasserooms</a>, Tutoriel sur React, consulté le 23/03/2021
-
-<a href="https://www.youtube.com/playlist?list=PLKgdkWe819ixRoJMWqQpebmUkqKaiTMBl">Youtube</a>, Tutoriel d'utilisation de React avec Symfony, consulté le 26/04/2021
-
+* <a href="https://www.youtube.com/watch?v=YnUA5Srm_gw">Youtube</a>, Tutoriel de stockage de données dans la page HTML, consulté le 23/03/2021
+* <a href="https://www.youtube.com/watch?v=DrQq-Pu_5iM">Youtube</a>, Tutoriel d'utilisation de React sur un ancien site en PHP, consulté le 23/03/2021
+* <a href="https://www.youtube.com/watch?v=UTusmVpwJXo&t=1362s">Youtube</a>, Tutoriel rapide de la compréhension et l'utilisation de React, consulté le 23/03/2021
+* <a href="https://openclassrooms.com/fr/courses/4664381-realisez-une-application-web-avec-react-js/4664388-decouvrez-lutilite-et-les-concepts-cles-de-react">OpenClasserooms</a>, Tutoriel sur React, consulté le 23/03/2021
+* <a href="https://www.youtube.com/playlist?list=PLKgdkWe819ixRoJMWqQpebmUkqKaiTMBl">Youtube</a>, Tutoriel d'utilisation de React avec Symfony, consulté le 26/04/2021
 * [Premiers épisodes de cette playlist](https://www.youtube.com/watch?v=V8G0ILBE-Ok&list=RDCMUCj_iGliGCkLcHSZ8eqVNPDQ&index=2&ab_channel=Grafikart.fr)
 * [ASCEO](https://www.acseo.fr/6-raisons-daimer-reactjs)
 * [Codeinwp](https://www.codeinwp.com/blog/angular-vs-vue-vs-react/)
