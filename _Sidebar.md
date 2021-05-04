@@ -20,6 +20,7 @@
 * [Outils utilisés pour liaison GitHub et utilisation](https://github.com/BaptisteBemel/DevIII-Projet/wiki/Outils-utilis%C3%A9s-pour-liaison-GitHub-et-utilisation)
 * [Linter](https://github.com/BaptisteBemel/DevIII-Projet/wiki/Linter)
 * [WorkFlow choisi](https://github.com/BaptisteBemel/DevIII-Projet/wiki/Workflow-Git)
+* [Testing](https://github.com/BaptisteBemel/DevIII-Projet/wiki/Testing)
 
 # API
 * [Présentation API](https://github.com/BaptisteBemel/DevIII-Projet/wiki/API-du-Projet)
