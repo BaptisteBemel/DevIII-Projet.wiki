@@ -13,3 +13,5 @@ Ensuite nous avons également testé la simple réponse de page du site, comme p
 ## Test End 2 End  
 Nous avons réalisé les test End 2 End en parallèle des tests d'intégration, c'est-à-dire que nous avons vérifié les bonnes redirections après les inscriptions, les connexions, les modifications de profil, ... . Nous nous sommes ainsi placés dans la peau d'un utilisateur lambda et avons vérifié que tout fonctionnait correctement. <br>
 Nous avons par exemple vérifié le bon fonctionnement de la redirection avec message d'erreur lors d'une mauvaise connexion, avec bonne connexion, lors d'une modification de profil, ... .
+### Outils 
+En ce qui concerne les test End 2 End plus poussés, nous utiliserons Panther qui est un outil facilitant la mise en place de ces tests. 
