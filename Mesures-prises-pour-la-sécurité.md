@@ -7,4 +7,4 @@ Symfony gère une grande partie des configurations et prend en charge aussi la s
 ## La base de données
 Au niveau de la sécurité de notre DB, nous devons l'installer sur le même serveur que le projet pour limiter les accès vers l'extérieur. Actuellement elle est disponible en extérieur.
 
-Pour sécuriser une base de données, il faut supprimer l'utilisateur "root" et le remplacer par un autre, l'utiliser en locale uniquement, avoir un minimum d'utilisateur, activer les logs et chiffrer les données(<a href="https://www.orange-business.com/fr/blogs/securite/bonnes-pratiques/10-conseils-pour-la-securite-de-votre-base-de-donnees">1</a>. 
+Pour sécuriser une base de données, il faut supprimer l'utilisateur "root" et le remplacer par un autre, l'utiliser en locale uniquement, avoir un minimum d'utilisateur, activer les logs et chiffrer les données(<a href="https://www.orange-business.com/fr/blogs/securite/bonnes-pratiques/10-conseils-pour-la-securite-de-votre-base-de-donnees">1</a>). 
