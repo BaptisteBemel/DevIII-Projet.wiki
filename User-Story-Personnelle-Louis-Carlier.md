@@ -15,6 +15,10 @@
 Avec cette US, chaque étudiant inscrit et ayant donc un compte enregistré dans la base de données aura la possibilité de modifier certaines informations présentes sur sa "fiche élève" visible par le professeur, afin de conserver ses données personnelles à jour. (Les informations de base présentes sur la fiche étant ajoutées dans la db lors de l'inscription de l'élève).<br><br>
 Cette User Story nécessite donc une interaction avec la base de données afin d'envoyer les bonnes instructions sql à effectuer afin de supprimer et de remplacer les données que l'élève désire modifier.<br> De cette manière lorsque le professeur consultera le profil d'un élève ayant modifié ses données, la requête retournera les informations "à jour" de l'élève.
 
+## Scénarios
+1) Si l'étudiant ne désire pas modifier toutes ces infos, il doit simplement modifier celle(s) qu'il désire changer et les autres resteront telles qu'elles étaient au par avant. En effet les champs du formulaires sont déjà "pré remplis". Ainsi si l'étudiant une fois rentré dans la page dédiée aux modifications de profil décide de ne plus modifier celui-ci, il lui suffit d'appuyer sur valider et aucun changement ne se fera.<br><br>
+2) Si l'étudiant désire modifier son mot de passe dans la page dédiée sur son profil élève, et qu'il effectue une erreur dans la non-conformité du nouveau mot de passe ou dans la répétition de celui-ci, une erreur apparait et le modification n'est pas effectuée. L'étudiant devra alors recommencer l'opération en corrigeant son erreur si il veut que le changement s'enregistre dans la base de données.
+
 ## Critères d'acceptation
 * L'étudiant peut modifier ses informations personnelles à l'aide d'un formulaire.
 * Les modifications faites par l'étudiant sont bien envoyées/appliquées à la base de données.
