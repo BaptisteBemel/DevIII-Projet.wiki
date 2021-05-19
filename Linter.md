@@ -1,8 +1,9 @@
 # Outil utilisé
 Pour le Linter de notre projet, nous avons décidé d'utiliser les correcteurs implémentés de base à nos éditeurs de texte. En complément à cela, nous utilisons également l'extension Kite, qui permet une auto-implémentation de grande qualité.<br>
 Egalement, Symfony est doté d'un linter de qualité qui permet de détecter n'importe quelle erreur qui aurait pu passer au delà du vérificateur de Visual Studio Code. Il s'agit de commande à entrer dans le terminal et qui permet de vérifier si tous les fichiers cités dans la commande sont correctement implémentés (pas de faute de syntaxe, pas de mauvaise conventions utilisées, ...)<br>
-Son utilisation est très simple, il suffit de se situer dans la racine du projet et d'exécuter en terminal la commande lint:controller <nom_fichier> ou lint:controller <nom_dossier>, la première commande permet de contrôler les bonnes conventions d'un controller dans un fichier spécifique, tandis que la seconde permet d'exécuter cette vérification directement dans un dossier (ex : lint:controller Controller permet de vérifier les conventions normalement utilisées dans la création d'un controller dans le dossier Controller). <br>
-Cette méthode fonctionne également avec fichiers twig, les xliff ainsi que les fichiers de configurations yaml. <br>
+Son utilisation est très simple, il suffit de se situer dans la racine du projet et d'exécuter en terminal la commande lint:twig <nom_fichier> ou lint:controller <nom_dossier>, la première commande permet de contrôler les bonnes conventions d'un controller dans un fichier spécifique, tandis que la seconde permet d'exécuter cette vérification directement dans un dossier (ex : lint:twig Template permet de vérifier les conventions normalement utilisées dans la création d'un fichier twig dans le dossier Template). <br>
+Cette méthode fonctionne également avec fichiers container, les xliff ainsi que les fichiers de configurations yaml. <br>
+Nous pouvons également demander une sortie sous format JSON si nous en avons besoin grâce au paramètre "_--format=json_".<br>
 Ce linter permet ainsi la bonne vérification de tout le code en plus de Visual Studio.
 
 # Règle de syntaxe
