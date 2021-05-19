@@ -7,4 +7,4 @@ Aujourd'hui, M.Vanzeveren est toujours indépendant mais travaille également av
 
 Nous sommes rentrés en contact avec le client via son fils. Un des membres de l'équipe a déjà plusieurs fois rencontré le client. <br>
 Concernant le projet, le client a fournis à l'équipe toutes les informations importantes lors de conversations teams ainsi que par messages. <br> 
-Le client s'est montré disponible si nous avions besoin de plus de précisions le concernant lui et le site. <br> 
+Le client s'est montré disponible si nous avions besoin de plus de précisions le concernant lui et le site et ce, même le jour même. <br> 
