@@ -29,6 +29,8 @@ Ces dates viendront s'afficher en placeholder du calendrier lorsque le professeu
 ### Scénario 3 : Pas de nouvelles date
 Etant donné que le professeur a cliqué sur le bouton d'enregistrement de nouvelles dates et qu'aucune n'a été saisie, un message s'affiche demandant au professeur s'il est sûr de vouloir quitter la page sans avoir introduit de nouvelles dates.
 
+### Scénario 4 : Envoi correcte
+Etant donné que le professeur a correctement remplir son formulaire, les dates sont correctement envoyées à la base de données et ces nouvelles disponibilités sont ajoutées aux étudiants.
 
 ## Critères d'acceptation
 * Le professeur a accès à un formulaire inaccessible aux étudiants.
