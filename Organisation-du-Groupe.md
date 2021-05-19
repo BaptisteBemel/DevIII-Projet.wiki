@@ -9,6 +9,10 @@ Nous réalisons une entrevue avec notre professeur chaque mercredi durant laquel
 De plus, nous avons également un rendez-vous hebdomadaire entre nous durant lequel nous nous répartissons les tâches et le travail à effectuer avant le prochain coaching et pour avancer de manière suffisante.  
 
 # Avis
+##Général 
+D'un point de vue général, tout le monde est d'accord pour dire que l'entente est bonne et que nous avançons à un rythme suffisant. Les points positifs à garder sont cette dynamique positive de groupe, le fait qu'on se mette d'accord tous ensemble avant de prendre une nouvelle User Story est également un point important à garder.<br>
+Dans les points à corriger, nous pourrions organiser des rendez-vous hebdomadaires durant lesquels nous nous retrouvons et nous nous mettons d'accords sur certains points.
+
 ## Arthur Schamroth
 Je n'ai pas réellement de critiques à donner sur l'organisation du groupe, si ce n'est que nous devrions nous fixer un jour par semaine, autre que le mercredi, pour nous mettre d'accord sur certains points et réaliser certains points de coaching ensemble.
 
