@@ -5,7 +5,8 @@ Nous avions également décidé de travailler de la sorte car nous pensions que 
 La plupart du temps nous travaillons chacun de notre coté ou par groupe de deux afin de nous concentrer sur le point sur lequel nous devons avancer, nous nous mettons cependant toujours d'accord sur qui doit faire quoi avant de réaliser n'importe quelle tâche. Pour ce faire, nous communiquons soit par message, soit par conversation vocale.
 
 # Planning 
-Nous réalisons une entrevue avec notre professeur chaque mercredi durant laquelle nous présentons notre avancement dans le projet. A côté de cela, nous n'avons pas réellement de planning fixé entre nous.
+Nous réalisons une entrevue avec notre professeur chaque mercredi durant laquelle nous présentons notre avancement dans le projet.<br>
+De plus, nous avons également un rendez-vous hebdomadaire entre nous durant lequel nous nous répartissons les tâches et le travail à effectuer avant le prochain coaching et pour avancer de manière suffisante.  
 
 # Avis
 ## Arthur Schamroth
