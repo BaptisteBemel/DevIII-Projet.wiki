@@ -24,11 +24,11 @@ Lorsque je souhaite accéder à mon profil en modifiant l'url ("/espace_eleve/pr
 Alors la page du profil me redirige vers celle de connexion.
 
 ## Critères d'acceptation
-- Le profil d'un élève est accessible uniquement par lui-même.
+- Le profil d'un élève est accessible uniquement par lui-même
 
-- Les données doivent être propres à chaque utilisateur qui font la requête.
+- Les données doivent être propres à chaque utilisateur qui font la requête
 
-- Il est accessible si l'utilisateur est connecté.
+- Il est accessible si l'utilisateur est connecté
 
 ## Prérequis
 - La base de données doit être accessible pour récupérer les informations de l'utilisateur
@@ -37,7 +37,7 @@ Alors la page du profil me redirige vers celle de connexion.
 
 - Le compte utilisateur doit être créé
 
-- L'utilisateur doit être connecté à internet
+- L'utilisateur doit être connecté à internet et à son compte utilisateur
 
 ## Emplacement
 Cette page est accessible via un bouton, nommé "Profil", se situant dans la barre de navigation du site.
