@@ -82,3 +82,5 @@ L'élève peut poser différentes questions dans la FAQ afin que le professeur y
 En tant que professeur, je souhaite pouvoir accéder aux questions posées par les utilisateurs non connectés.
 ## US21) Dépôt questions cours
 En tant qu'étudiant, je souhaite pouvoir déposer des ressources ainsi qu'une ou plusieurs questions relatives à ces ressources afin que le professeur puisse s'y préparer à l'avance.
+## US21) Suppression d'une disponibilité
+En tant que professeur je souhaite pouvoir supprimer des disponibilités afin de changer d'avis lorsque j'ai inscrit une disponibilité.
