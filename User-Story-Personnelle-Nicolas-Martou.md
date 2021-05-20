@@ -9,7 +9,7 @@
 
 # Nicolas - US 7 - En tant qu'élève inscrit je souhaite afficher mon profil afin de pouvoir avoir accès à mes informations
 ## Explication US
-Cette US mets en place une page qui prend toutes les données relatives aux élèves (utilisateurs) du site et les affiches. Ces informations seront visibles d'une certaine manière en fonction du publique qui la regardera.<br>
+Cette US mets en place une page qui prend toutes les données relative à l'élève (utilisateur) du site faisant la requête et les affiches. Ces informations seront visibles d'une certaine manière en fonction du publique qui la regardera.<br>
 Dans le cadre de cette US, l'API ira demander les informations au serveur afin qu'il renvoie les données à afficher lors du chargement du profil correspondant.
 
 ## Scénarios
