@@ -62,7 +62,7 @@ Dans cette US, il se trouvera une liste avec les différentes plages horaires di
 ## API et Lien utilisés
 La liaison avec la base de données sera faite à partir d'une API qui récupèrera les disponibilités du professeur et qui pourra les modifier. La liaison doit aussi permettre la modification des calendriers des utilisateurs concernés. Ces liaisons sont créées via Symfony.
 L'API utilisée pour récupérer les disponibilités est GET/api/dispo/get.
-Celle pour modifier faire des changement sur la base de donnée est PUT/api/dispo/post
+Celle pour modifier faire des changement sur la base de donnée est PUT/api/dispo/put
 
 ## En cas de réussite ou d'échec
 Une fois une ou plusieurs plages horaires choisie(s), avec un nombre de plages horaires maximum prédéfini, et quand l'élève aura confirmer son choix, si c'est possible, ces plages horaires ne seront plus disponibles pour la prise de rendez-vous. Elles doivent être ajoutées au calendrier du professeur et de l'élève avec les informations concernant le rendez-vous à savoir l'horaire et les informations de l'élève tel que son nom, son adresse et la matière du cours.
