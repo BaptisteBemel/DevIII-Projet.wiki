@@ -21,7 +21,7 @@ Alors je peux apercevoir mes données enregistrés lors de mon inscription et/ou
 <h3>Deuxième scénario</h3>
 En tant qu'utilisateur non-connecté,
 Lorsque je souhaite accéder à mon profil en modifiant l'url ("/espace_eleve/profil_eleve")
-Alors la page du profil me redirige vers celle de connexion
+Alors la page du profil me redirige vers celle de connexion.
 
 ## Critères d'acceptation
 - Le profil d'un élève est accessible uniquement par lui-même.
