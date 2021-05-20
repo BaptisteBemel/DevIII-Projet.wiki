@@ -25,7 +25,7 @@ Cette User Story nécessite donc une interaction avec la base de données afin d
 * Après modification des infos, la fiche de l'étudiant est à jour sur le site.
 
 ## Prérequis
-* Le compte du professeur doit être créé en mode admin et non pas en mode user (étudiant).
+* Le compte de l'élève doit être créé.
 * La liaison avec la base de données doit être créée et fonctionnelle.
 * Le système d'inscription et de connexion doit être implémenté.
 * L'ajout des fiches élèves inscrits visible par le professeur doit être implémenté.
@@ -43,7 +43,7 @@ Cette page contiendra également un bouton afin de "submit" les données modifi�
 
 ## API et Lien utilisés
 Toutes les liaisons (envoi et récupération de données) avec la base de données se font directement dans Symfony.<br>
-En effet ce framework permet de gérer cela de manière autonome.
+En effet ce framework permet de gérer cela de manière autonome. La méthode d'API appelée est modification_user.
 
 ## En cas de réussite
 Un message apparaîtra pour valider que les modifications ont bien été envoyées/appliquées à la base de données.<br>
