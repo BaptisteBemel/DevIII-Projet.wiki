@@ -10,15 +10,18 @@
 # Nicolas - US 7 - En tant qu'élève inscrit je souhaite afficher mon profil afin de pouvoir avoir accès à mes informations
 ## Explication US
 Cette US mets en place une page qui prend toutes les données relatives aux élèves (utilisateurs) du site et les affiches. Ces informations seront visibles d'une certaine manière en fonction du publique qui la regardera.<br>
-Dans le cadre de cette US, l'API ira demander les informations au serveur afin qu'il renvoie les données à afficher lors du chargement du profil correspondant. Un bouton présent près de l'adresse permet la redirection vers l'application Google Maps en fonction du support (smartphone, ordinateur).
+Dans le cadre de cette US, l'API ira demander les informations au serveur afin qu'il renvoie les données à afficher lors du chargement du profil correspondant.
 
 ## Scénarios
 <h3>Premier scénario</h3>
-L'étudiant arrive sur la page et voit toutes ses données personnels (avec le mot de passe caché).
-
 En tant qu'étudiant connecté, je possède un nom d'utilisateur de type "user"
 Quand j'accède à la page de mon profil "/espace_eleve/profil_eleve"
 Alors je peux apercevoir mes données enregistrés lors de mon inscription et/ou à la modification de mes données.
+
+<h3>Deuxième scénario</h3>
+En tant qu'utilisateur non-connecté,
+Lorsque je souhaite accéder à mon profil en modifiant l'url ("/espace_eleve/profil_eleve")
+Alors la page du profil me redirige vers celle de connexion
 
 ## Critères d'acceptation
 - Le profil d'un élève est accessible uniquement par lui-même.
@@ -49,7 +52,7 @@ Différentes informations devront venir de la base de données. Elles sont : le 
 La barre de navigation sera disponible à tout moment.
 
 ## En cas de réussite
-Toutes les informations présentes sur l'utilisateur concerné dans la base de données sont visibles sur la page (les informations plus sensibles sont cachées, par exemple le mot de passe ou encore l'adresse mail). Seul l'utilisateur concerné ou l'administrateur (professeur) ont accès aux informations.
+Toutes les informations présentes sur l'utilisateur concerné dans la base de données sont visibles sur la page (les informations plus sensibles sont cachées, par exemple le mot de passe ou encore l'adresse mail). Seul l'utilisateur concerné a accès aux informations.
 
 ## En cas d'échec
 En cas d'échec, l'utilisateur reçoit un message d'alerte afin de signaler le type d'erreur (500, 300, ...) et explique d'où provient l'erreur. En fonction du cas, soit l'utilisateur doit quitter la page web car elle n'est plus accessible, soit elle est redirigée vers la page d'accueil.
