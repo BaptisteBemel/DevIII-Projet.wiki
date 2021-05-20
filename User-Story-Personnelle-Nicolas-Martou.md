@@ -14,14 +14,14 @@ Dans le cadre de cette US, l'API ira demander les informations au serveur afin q
 
 ## Scénarios
 <h3>Premier scénario</h3>
-En tant qu'étudiant connecté, je possède un nom d'utilisateur de type "user"
-Quand j'accède à la page de mon profil "/espace_eleve/profil_eleve"
-Alors je peux apercevoir mes données enregistrés lors de mon inscription et/ou à la modification de mes données.
+En tant qu'étudiant connecté, je possède un nom d'utilisateur de type "user"<br>
+Quand j'accède à la page de mon profil "/espace_eleve/profil_eleve"<br>
+Alors je peux apercevoir mes données enregistrés lors de mon inscription et/ou à la modification de mes données.<br>
 
 <h3>Deuxième scénario</h3>
-En tant qu'utilisateur non-connecté,
-Lorsque je souhaite accéder à mon profil en modifiant l'url ("/espace_eleve/profil_eleve")
-Alors la page du profil me redirige vers celle de connexion.
+En tant qu'utilisateur non-connecté,<br>
+Lorsque je souhaite accéder à mon profil en modifiant l'url ("/espace_eleve/profil_eleve")<br>
+Alors la page du profil me redirige vers celle de connexion.<br>
 
 ## Critères d'acceptation
 - Le profil d'un élève est accessible uniquement par lui-même
