@@ -16,8 +16,15 @@ Dans le cadre de cette US, l'API ira demander les informations au serveur afin q
 <h3>Premier scénario</h3>
 L'étudiant arrive sur la page et voit toutes ses données personnels (avec le mot de passe caché).
 
+En tant qu'étudiant connecté, je possède un nom d'utilisateur de type "user"
+Quand j'accède à la page de mon profil "/espace_eleve/profil_eleve"
+Alors je peux apercevoir mes données enregistrés auparavant.
+
 <h3>Second scénario</h3>
 Le professeur voit la page avec les informations lui étant utile avec un bouton qui redirige vers l'application ou la page internet de Google Maps avec l'adresse déjà encodée.
+
+En tant que professeur connecté, je possède un compte d'administrateur
+Et quand j'accède à la page 
 
 ## Critères d'acceptation
 - Le profil d'un élève est accessible uniquement par lui-même et le professeur.
@@ -37,7 +44,7 @@ Cette page est accessible via un bouton, nommé "Profil", se situant dans la bar
 ## Maquettes
 
 ![1ereMaquette](https://media.discordapp.net/attachments/806146443361779777/824202909003546624/Vue_user_profile.png?width=805&height=440)
-![2emeMaquette](https://media.discordapp.net/attachments/806146443361779777/824202897822449684/vue_admin_profile.png?width=805&height=440)
+//![2emeMaquette](https://media.discordapp.net/attachments/806146443361779777/824202897822449684/vue_admin_profile.png?width=805&height=440)
 
 ## Champs disponibles
 Différentes informations devront venir de la base de données. Elles sont : le pseudo, le nom, le prénom, l'adresse mail, le mot de passe (caché), l'adresse, année d'étude (et la matière), sexe, l'âge.
