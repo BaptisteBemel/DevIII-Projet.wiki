@@ -31,8 +31,7 @@ Cette User Story nécessite donc une interaction avec la base de données afin d
 * L'ajout des fiches élèves inscrits visible par le professeur doit être implémenté.
 
 ## Emplacement
-Cette US sera accessible par les élèves inscrits pour leur propre "fiche".<br>
-Ce formulaire sera situé dans l'interface de chaque étudiant.
+Cette US sera accessible par les élèves inscrits pour leur propre "fiche", pour y accéder l'étudiant devra aller dans "espace élève" via la barre de navigation, ensuite cliquer sur le bouton "voir profil". Après cela, il aura accès à 2 boutons: "Modifier Profil" et "Modifier MDP" pour modifier les informations qu'il souhaite changer.
 
 ## Maquettes
 ![maquette](https://media.discordapp.net/attachments/675417046888218641/824027548434038875/Untitled_Diagram.png)
