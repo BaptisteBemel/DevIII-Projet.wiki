@@ -64,4 +64,6 @@ Une autre erreur peut subvenir dans le cas ou une personne n'est pas connecté a
 - Exemple 2 : Si le serveur n'est plus accessible à cause d'une attaque DDos (attaque de déni de service) de celui-ci, l'utilisateur aura une page affichant l'erreur 404 signalant le fait que le serveur ou la page n'est plus accessible. Dans ce cas, l'utilisateur doit attendre que le service soit de nouveau disponible.
 
 ## API et liens
-L'affichage du profil se situe dans l'espace élève de l'api. Il y a donc à la racine "/espace_eleve". Cette US se situe en tant qu'enfant de cette racine : "/espace_eleve/profil_eleve". Ces liens font références vers des pages précisées dans Symfony avec leur chemin respectif. Symfony cache un maximum d'information à l'utilisateur donc il n'existe pas forcément dans le programme un dossier dans la racine du projet nommé "espace_eleve" avec un fichier "profil_eleve".
+L'affichage du profil se situe dans l'espace élève de l'api. Il y a donc à la racine "/espace_eleve". Cette US se situe en tant qu'enfant de cette racine : "/espace_eleve/profil_eleve". 
+
+Ces liens font références vers des pages précisées dans Symfony avec leur chemin respectif. Symfony cache un maximum d'information à l'utilisateur donc il n'existe pas forcément dans le programme un dossier dans la racine du projet nommé "espace_eleve" avec un fichier "profil_eleve".
