@@ -60,7 +60,7 @@ Sur cette page, on retrouvera également deux boutons, ceux-ci permettront au pr
 Nous retrouverons également une zone de texte expliquant au professeur comment se servir de cette page.
 
 ## API et Lien utilisés
-Pour permettre la liaison entre le formulaire de dates et la base de données, il faudra utiliser les mêmes liens et la même API que pour les enregistrements et connexion, c'est-à-dire les liaisons créées via Symfony. En effet ce framework permet une connectivité fiable et facilitée directement sans avoir à utiliser d'autres composants.
+Pour permettre la liaison entre le formulaire de dates et la base de données, il faudra utiliser les mêmes liens et la même API que pour les enregistrements et connexion, c'est-à-dire les liaisons créées via Symfony. En effet ce framework permet une connectivité fiable et facilitée directement sans avoir à utiliser d'autres composants. La méthode d'API dispos est nécessitée dans cette US.
 
 ## En cas de réussite
 Un message apparait à l'écran indiquant que l'opération s'est bien passée. Ce message n'apparait évidemment que lors des enregistrements de date, le listing des dates sélectionnées étant déjà un facteur indiquant la réussite de l'opération.<br>
