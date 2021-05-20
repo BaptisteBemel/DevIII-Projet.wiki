@@ -18,43 +18,47 @@ L'étudiant arrive sur la page et voit toutes ses données personnels (avec le m
 
 En tant qu'étudiant connecté, je possède un nom d'utilisateur de type "user"
 Quand j'accède à la page de mon profil "/espace_eleve/profil_eleve"
-Alors je peux apercevoir mes données enregistrés auparavant.
-
-<h3>Second scénario</h3>
-Le professeur voit la page avec les informations lui étant utile avec un bouton qui redirige vers l'application ou la page internet de Google Maps avec l'adresse déjà encodée.
-
-En tant que professeur connecté, je possède un compte d'administrateur
-Et quand j'accède à la page 
+Alors je peux apercevoir mes données enregistrés lors de mon inscription et/ou à la modification de mes données.
 
 ## Critères d'acceptation
-- Le profil d'un élève est accessible uniquement par lui-même et le professeur.
+- Le profil d'un élève est accessible uniquement par lui-même.
 
-- Le professeur n'a accès qu'à certaines informations lui étant utiles (adresse, numéro de téléphone, nom, prénom,...)
+- Les données doivent être propres à chaque utilisateur qui font la requête.
+
+- Il est accessible si l'utilisateur est connecté.
 
 ## Prérequis
 - La base de données doit être accessible pour récupérer les informations de l'utilisateur
 
 - La page doit pouvoir accepter des données entrantes
 
-- Les comptes utilisateurs et administrateur doivent être créés
+- Le compte utilisateur doit être créé
+
+- L'utilisateur doit être connecté à internet
 
 ## Emplacement
 Cette page est accessible via un bouton, nommé "Profil", se situant dans la barre de navigation du site.
+Si l'utilisateur n'est pas connecté, le bouton se grise et n'est pas accessible.
 
 ## Maquettes
 
-![1ereMaquette](https://media.discordapp.net/attachments/806146443361779777/824202909003546624/Vue_user_profile.png?width=805&height=440)
-//![2emeMaquette](https://media.discordapp.net/attachments/806146443361779777/824202897822449684/vue_admin_profile.png?width=805&height=440)
+![Maquette affichage profil](https://media.discordapp.net/attachments/806146443361779777/824202909003546624/Vue_user_profile.png?width=805&height=440)
 
 ## Champs disponibles
-Différentes informations devront venir de la base de données. Elles sont : le pseudo, le nom, le prénom, l'adresse mail, le mot de passe (caché), l'adresse, année d'étude (et la matière), sexe, l'âge.
+Différentes informations devront venir de la base de données. Elles sont : le pseudo, le nom, le prénom, l'adresse mail, le mot de passe (caché), l'adresse, année d'étude (et la matière), le sexe et l'âge.
 La barre de navigation sera disponible à tout moment.
 
 ## En cas de réussite
-Toutes les informations présentes sur la personne concernée dans la base de données sont visibles sur la page (les informations plus sensibles sont en partie cachées, par exemple le mot de passe ou encore l'adresse mail). Seul l'utilisateur concerné ou l'administrateur (professeur) ont accès aux informations.
+Toutes les informations présentes sur l'utilisateur concerné dans la base de données sont visibles sur la page (les informations plus sensibles sont cachées, par exemple le mot de passe ou encore l'adresse mail). Seul l'utilisateur concerné ou l'administrateur (professeur) ont accès aux informations.
 
 ## En cas d'échec
-En cas d'échec, soit la personne est redirigée vers une page d'erreur "404" dans le cas où le serveur ne serait plus disponible ou une erreur des développeurs a été mise en place lors de la dernière mise à jour du site. Soit, il reçoit un message d'alerte disant que la personne n'as pas le droit d'accès à la page car n'étant pas l'élève recherché.
+En cas d'échec, l'utilisateur reçoit un message d'alerte afin de signaler le type d'erreur (500, 300, ...) et explique d'où provient l'erreur. En fonction du cas, soit l'utilisateur doit quitter la page web car elle n'est plus accessible, soit elle est redirigée vers la page d'accueil.
+
+Une autre erreur peut subvenir dans le cas ou une personne n'est pas connecté alors la page la redirige automatiquement vers la page de connexion. Celle-ci lui permettra de se connecter et d'après seulement pouvoir accéder à son profil.
+
+- Exemple 1 : Si les données n'ont pas réussi à atteindre la page et à s'afficher, un message apparaît pour avertir que le processus de récupération des données n'a pas réussi et dans ce cas, la page redirige l'utilisateur vers la page d'accueil. L'utilisateur peut revenir sur la page du profil afin de retenter sa chance.
+
+- Exemple 2 : Si le serveur n'est plus accessible à cause d'une attaque DDos (attaque de déni de service) de celui-ci, l'utilisateur aura une page affichant l'erreur 404 signalant le fait que le serveur ou la page n'est plus accessible. Dans ce cas, l'utilisateur doit attendre que le service soit de nouveau disponible.
 
 ## API et liens
-Symfony gère l'API de recherche des informations liés à la personne.
+L'affichage du profil se situe dans l'espace élève de l'api. Il y a donc à la racine "/espace_eleve". Cette US se situe en tant qu'enfant de cette racine : "/espace_eleve/profil_eleve".
