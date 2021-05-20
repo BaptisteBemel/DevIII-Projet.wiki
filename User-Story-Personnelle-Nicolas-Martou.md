@@ -42,6 +42,7 @@ Alors la page du profil me redirige vers celle de connexion.<br>
 ## Emplacement
 Cette page est accessible via un bouton, nommé "Profil", se situant dans la barre de navigation du site.
 Si l'utilisateur n'est pas connecté, le bouton se grise et n'est pas accessible.
+La page affiche l'espace élève et affiche le bouton "Voir Profil" permettant d'aller sur la page de la "user story".
 
 ## Maquettes
 
