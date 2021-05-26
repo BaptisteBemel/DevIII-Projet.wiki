@@ -15,3 +15,10 @@ Nous avons réalisé les test End 2 End en parallèle des tests d'intégration, 
 Nous avons par exemple vérifié le bon fonctionnement de la redirection avec message d'erreur lors d'une mauvaise connexion, avec bonne connexion, lors d'une modification de profil, ... .
 ### Outils 
 En ce qui concerne les test End 2 End plus poussés, nous utiliserons Panther qui est un outil facilitant la mise en place de ces tests. 
+
+## Sources
+* [Doc Officielle Symfony](https://symfony.com/doc/current/testing.html)
+* [Youtube](https://www.youtube.com/watch?v=ukocHoa8y3o&list=LL&index=4&t=456s), Introduction au testing avec Symfony
+* [Youtube](https://www.youtube.com/watch?v=hJqQNKHvHBw&list=LL&index=3&t=7s), Tests End2End avec Panther
+* [Youtube](https://www.youtube.com/watch?v=3WRkzOHs1rY&list=LL&index=4&t=414s), Test Coverage
+
