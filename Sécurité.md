@@ -1,0 +1,27 @@
+# Choix Serveur
+Nous nous sommes orientés vers un serveur "Heroku" qui est une entreprise proposant des serveurs qui permettent la mise en ligne d'applications web. 
+
+## Justification 
+Nous avons décidé de nous orienter vers cette solution car il s'agissait d'un des serveurs suggérés dans la documentation Symfony, après avoir pris connaissance de son utilisation, de ses points positifs et négatifs nous nous sommes décidés à l'utiliser. <br>
+#### Les points forts d'un serveur Heroku sont : 
+* Sa simplicité de mise en place pour des projets simples
+* Sa sécurité assurée sans modification du projet (HTTPS)
+* Son offre gratuite qui permet aux étudiants ou aux petites entreprises de mettre leurs applications Web gratuitement en ligne
+* La possibilité de créer une base de données liées à notre projet sans devoir modifier quoi que ce soit dans le projet. Sans pour autant que ceci soit une obligation en effet, Heroku parvient à créer des liaisons entre le site et n'importe quelle base de données (C'est d'ailleurs ce que nous avons fait dans ce projet ,au début de la mise en ligne nous pensions utiliser la base de données Heroku, au final, nous avons décidé de conserver notre base de données sur OVH.)
+* Une bonne documentation
+* Bonne popularité et ainsi beaucoup de forums sur lesquels trouver des solutions
+
+#### Les points faibles sont : 
+* La complexité de la mise en ligne pour un projet Symfony (contrairement à d'autres frameworks)
+* La mauvaise documentation trouvée en ligne concernant la mise en ligne d'application Symfony
+
+Après avoir comparé les différents points positifs et négatifs nous avons ainsi décidé de nous orienter vers ce serveur Heroku.
+
+## Explication Configuration Serveur
+
+La démarche à suivre pour mettre une application en ligne via Heroku est de créer un dépôt git dédié au site en ligne, ce dépôt sera utilisé par Heroku afin d'y récupérer le code à traiter. Pour créer et fournir ce dépôt git, nous avions soit le choix de directement réaliser les différentes commandes git sur ce dépôt, soit nous pouvions directement lier ce dépôt git Heroku au git utilisé pour notre projet. Nous avons décidé d'utiliser la deuxième méthode pour développer notre site plus rapidement.<br>
+Une fois les ressources envoyées vers ce dépôt, nous avons ajouté deux buildpacks disponibles sur Heroku : 
+* Le premier, NodeJs, qui permet l'utilisation du Webpack-Encore et gère ainsi la partie react du site,
+* Le second, PHP, qui permet bien évidemment le fonctionnement de tout le reste du projet codé en PHP.
+Nous nous 
+
