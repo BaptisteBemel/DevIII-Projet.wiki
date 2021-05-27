@@ -23,5 +23,13 @@ La démarche à suivre pour mettre une application en ligne via Heroku est de cr
 Une fois les ressources envoyées vers ce dépôt, nous avons ajouté deux buildpacks disponibles sur Heroku : 
 * Le premier, NodeJs, qui permet l'utilisation du Webpack-Encore et gère ainsi la partie react du site,
 * Le second, PHP, qui permet bien évidemment le fonctionnement de tout le reste du projet codé en PHP.
-Nous nous 
+
+Ces buildpacks nous ont ainsi permis d'utiliser des commandes nécessaires quant au bon fonctionnement du react, telles que "npm run dev" ou "npm install @symfony/webpack-encore --save-dev".<br>
+Ensuite, nous avons également dû installer "apache-pack" dans notre projet afin de permettre la bonne liaison des URL entre elles. Pour ce faire, nous avons effectué la commande "composer req symfony/apache-pack", après cette commande un .htaccess est créé, et les URL sont fonctionnelles.
+Afin de lier Heroku avec notre projet Symfony, nous avons également dû configurer une "APP_SECRET" dans Heroku ainsi que dans le .env du projet.<br>
+Enfin, une fois le déploiement effectué, le site est directement accessible en ligne et ce, en https, sans que nous ayons à modifier quoi que ce soit dans les fichiers de configuration.<br>
+
+
+
+
 
