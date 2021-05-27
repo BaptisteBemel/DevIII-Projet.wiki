@@ -46,3 +46,8 @@
 * [Youtube](https://www.youtube.com/watch?v=hJqQNKHvHBw&list=LL&index=3&t=7s), Tests End2End avec Panther
 * [Youtube](https://www.youtube.com/watch?v=3WRkzOHs1rY&list=LL&index=4&t=414s), Test Coverage
 * [Github](https://github.com/symfony/panther) 
+
+## Mise en ligne 
+* [Heroku](https://dashboard.heroku.com/apps)
+* [Youtube](https://www.youtube.com/watch?v=sxH_0uSft3M&t=2338s)
+
