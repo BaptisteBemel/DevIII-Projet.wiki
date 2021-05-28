@@ -28,7 +28,6 @@ Cette User Story nécessite donc une interaction avec la base de données afin d
 * Le compte de l'élève doit être créé.
 * La liaison avec la base de données doit être créée et fonctionnelle.
 * Le système d'inscription et de connexion doit être implémenté.
-* L'ajout des fiches élèves inscrits visible par le professeur doit être implémenté.
 
 ## Emplacement
 Cette US sera accessible par les élèves inscrits pour leur propre "fiche", pour y accéder l'étudiant devra aller dans "espace élève" via la barre de navigation, ensuite cliquer sur le bouton "voir profil". Après cela, il aura accès à 2 boutons: "Modifier Profil" et "Modifier MDP" pour modifier les informations qu'il souhaite changer.
@@ -50,7 +49,7 @@ En effet ce framework permet de gérer cela de manière autonome. La méthode d'
 
 ## En cas de réussite
 Un message apparaîtra pour valider que les modifications ont bien été envoyées/appliquées à la base de données.<br>
-De plus, après soumission, l'élève sera redirigé vers la "home page" de son interface dédiée.
+De plus, après soumission, l'élève sera redirigé vers sa fiche personnelle de son interface dédiée.
 
 ## En cas d'échec
 Les champs du formulaire contiendront des conditions sur les valeurs qu'ils contiennent et retourneront éventuellement des erreurs si les valeurs ajoutées par l'élève sont incorrectes. Ceci d'une manière semblable aux formulaires d'inscription.
