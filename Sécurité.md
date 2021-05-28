@@ -29,6 +29,28 @@ Ensuite, nous avons également dû installer "apache-pack" dans notre projet afi
 Afin de lier Heroku avec notre projet Symfony, nous avons également dû configurer une "APP_SECRET" dans Heroku ainsi que dans le .env du projet.<br>
 Enfin, une fois le déploiement effectué, le site est directement accessible en ligne et ce, en https, sans que nous ayons à modifier quoi que ce soit dans les fichiers de configuration.<br>
 
+## Sécurité 
+### Serveur
+Nous nous sommes portés sur le choix d'un serveur Heroku car il assure une certaine sécurité lui-même (en assurant le https), de plus Symfony gère dans son .htaccess beaucoup de paramètres de sécurité.<br>
+Utilisant un service en ligne nous n'avons pas dû citer d'ouverture de ports, nous ne pensons donc pas avoir de faille de sécurité à ce niveau.<br>
+Heroku permet la création de sous-administrateur dans nos projets. Ainsi, nous avons chacun un compte Heroku sous-administrateur intégré dans le projet Heroku de Baptiste, qui est lui administrateur. 
+
+### Base de données
+Pour la base de données, nous nous sommes orientés pour une base de données hébergées sur OVH. Le système de backup est organisé de manière automatique, une sauvegarde par jour s'effaçant au bout d'un mois pour permettre la récupération des données en cas de crash de la base de données. <br>
+Nous avons deux rôles au sein de notre base de données, l'administrateur, qui est ici le propriétaire de celle-ci, ainsi qu'un sous-administrateur qui est ici Arthur. <br>
+Cette base de données n'est évidemment pas accessible de l'extérieur sans les identifiants et les mots de passe pour s'y connecter.<br>
+Les mots de passe y sont cryptés afin d'assurer une sécurité légale des utilisateurs.<br>
+Voir GDPR : `https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32016R0679`
+
+## Outils utilisés
+### Tests Sécurité
+Afin de tester la sécurité de notre site, nous avons décidé d'utiliser le site [Dareboost](https://www.dareboost.com/). Ce site nous a ainsi permis de parfois voir des erreurs et de les corriger.
+
+### Tests Accès
+Afin de tester l'accessibilité de notre site, nous avons décider d'utiliser l'extension Visual Studio "Thunder Client", qui permet d'enregistrer des URL et de vérifier que celles-ci soient accessibles plus facilement que de le faire manuellement dans un navigateur de recherche. 
+
+
+
 
 
 
