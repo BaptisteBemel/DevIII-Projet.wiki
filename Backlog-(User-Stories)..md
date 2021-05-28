@@ -43,7 +43,7 @@ En tant qu'étudiant, je souhaite pouvoir modifier certaines informations de mon
 
 L'utilisateur du site pourra modifier ses informations à tout moment afin que le professeur puisse avoir des informations à jour de ses élèves.
 ## US11) Consultation profil
-En tant que professeur, je souhaite pouvoir accéder à une fiche étudiante par élève afin de faciliter l'accès aux informations relatives des élèves.
+En tant que professeur, je souhaite pouvoir accéder aux fiches étudiantes des élève afin de faciliter l'accès aux informations relatives des élèves.
 
 Le professeur a accès à tous les détails (sauf mot de passe) des personnes inscrites sur le site.
 ## US12) Dépôt de ressources
