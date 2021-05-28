@@ -14,7 +14,7 @@
 * [R4 Choix et justification des technologies Front End](https://github.com/BaptisteBemel/DevIII-Projet/wiki/Choix-et-justification-des-technologies-Front-End)
 * [R3/5 Choix et justification des technologies Back End](https://github.com/BaptisteBemel/DevIII-Projet/wiki/Choix-et-justification-des-technologies-Back-End)
 * [R7 Choix et justification de la base de données](https://github.com/BaptisteBemel/DevIII-Projet/wiki/Choix-et-justification-de-la-base-de-donn%C3%A9es)
-* [R14 Sécurité](https://github.com/BaptisteBemel/DevIII-Projet/wiki/S%C3%A9curit%C3%A9)
+* [R14/19 Sécurité](https://github.com/BaptisteBemel/DevIII-Projet/wiki/S%C3%A9curit%C3%A9)
 
 # Groupe
 * [R12/18 Organisation Groupe](https://github.com/BaptisteBemel/DevIII-Projet/wiki/Organisation-du-Groupe)
