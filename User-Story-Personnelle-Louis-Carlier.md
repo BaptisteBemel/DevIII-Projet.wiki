@@ -41,7 +41,8 @@ Cette US sera accessible par les élèves inscrits pour leur propre "fiche", pou
 * Les valeurs déjà présentes dans la base de données seront de base "écrite" dans ces champs de manière à ce que l'information ne soit pas modifiée si l'étudiant désire ne pas la changer.
 * Cette page contiendra également un bouton afin de "submit" les données modifiées vers la base de données.
 * Un bouton de retour en arrière sera présent sur les pages de modification du profil afin de revenir à la page précédente si l'élève ne souhaite rien modifier.
-* Lorsqu'une modification a bien été appliquée, le bandeau "Profil mis à jour" apparait.
+* Lorsqu'une modification a bien été appliquée, le bandeau "Profil mis à jour" apparaitra.
+* Si lors de la soumission du formulaire, un ou plusieurs des champs est/sont vierges, celui-ci ne sera pas envoyé et un message d'erreur stipulant le problème apparaitra.
 
 ## API et Lien utilisés
 Toutes les liaisons (envoi et récupération de données) avec la base de données se font directement dans Symfony.<br>
