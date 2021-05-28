@@ -41,7 +41,7 @@ Cette US sera accessible par les élèves inscrits pour leur propre "fiche", pou
 * Cette page contiendra également un bouton afin de "submit" les données modifiées vers la base de données.
 * Un bouton de retour en arrière sera présent sur les pages de modification du profil afin de revenir à la page précédente si l'élève ne souhaite rien modifier.
 * Lorsqu'une modification a bien été appliquée, le bandeau "Profil mis à jour" apparaitra.
-* Si lors de la soumission du formulaire, un ou plusieurs des champs est/sont vierges, celui-ci ne sera pas envoyé et un message d'erreur stipulant le problème apparaitra.
+* Si lors de la soumission du formulaire, un ou plusieurs des champs est/sont vierges, celui-ci ne sera pas envoyé et un message d'erreur stipulant le problème apparaitra. Il y aura également un message d'erreur si l'élève introduit autre chose que des chiffres pour le numéro de téléphone.
 
 ## API et Lien utilisés
 Toutes les liaisons (envoi et récupération de données) avec la base de données se font directement dans Symfony.<br>
