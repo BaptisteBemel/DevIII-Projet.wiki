@@ -37,8 +37,11 @@ Cette US sera accessible par les élèves inscrits pour leur propre "fiche", pou
 ![maquette](https://media.discordapp.net/attachments/675417046888218641/824027548434038875/Untitled_Diagram.png)
 
 ## Champs utilisés
-Le champ utilisé dans cette US sera un formulaire (zones de saisie de texte) semblable à celui de l'inscription mais ne contenant que les éléments susceptibles de changer dans le temps (adresse, numéro de téléphone, ...).<br>Les valeurs déjà présentes dans la base de données seront de base "écrite" dans ces champs de manière à ce que l'information ne soit pas modifiée si l'étudiant désire ne pas la changer.<br>
-Cette page contiendra également un bouton afin de "submit" les données modifiées vers la base de données. <br>Un bouton de retour en arrière sera présent sur les pages de modification du profil afin de revenir à la page précédente si l'élève ne souhaite rien modifier.
+* Le champ utilisé dans cette US sera un formulaire (zones de saisie de texte) semblable à celui de l'inscription mais ne contenant que les éléments susceptibles de changer dans le temps (adresse, numéro de téléphone, ...).
+* Les valeurs déjà présentes dans la base de données seront de base "écrite" dans ces champs de manière à ce que l'information ne soit pas modifiée si l'étudiant désire ne pas la changer.
+* Cette page contiendra également un bouton afin de "submit" les données modifiées vers la base de données.
+* Un bouton de retour en arrière sera présent sur les pages de modification du profil afin de revenir à la page précédente si l'élève ne souhaite rien modifier.
+* Lorsqu'une modification a bien été appliquée, le bandeau "Profil mis à jour" apparait.
 
 ## API et Lien utilisés
 Toutes les liaisons (envoi et récupération de données) avec la base de données se font directement dans Symfony.<br>
