@@ -1,5 +1,5 @@
 # Choix Serveur
-Nous nous sommes orientés vers un serveur "Heroku" qui est une entreprise proposant des serveurs qui permettent la mise en ligne d'applications web. 
+Nous nous sommes orientés vers un serveur "Heroku/Apache" qui est une entreprise proposant des serveurs qui permettent la mise en ligne d'applications web. Heroku utilise ainsi des serveurs Apache pour héberger les applications Web.
 
 ## Justification 
 Nous avons décidé de nous orienter vers cette solution car il s'agissait d'un des serveurs suggérés dans la documentation Symfony, après avoir pris connaissance de son utilisation, de ses points positifs et négatifs nous nous sommes décidés à l'utiliser. <br>
