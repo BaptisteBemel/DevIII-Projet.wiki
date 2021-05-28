@@ -7,7 +7,14 @@ Pour notre API, nous avons décidé d'utiliser la méthode de nommage "snake_cas
 
 
 # 3) Listing des implémentation dans l'API.
-## 3.1) register : Permet l'inscription des différents utilisateurs dans la Base de données.
+## 3.1-1) /api/user : Permet l'obtention des information des utilisateurs du site
+### Utilisation 
+L'api user est utilisé un peu partout dans le projet et sert de base dans l'obtention des données des utilisateurs du site.
+
+## Exemple de retour de requête
+![api_user](https://user-images.githubusercontent.com/78424029/120005163-e07b8f80-bfd7-11eb-806a-1fcbb697225c.PNG)
+
+## 3.1-2) register : Permet l'inscription des différents utilisateurs dans la Base de données.
 ### Scénario 
 En tant qu'utilisateur non connecté, je souhaite pouvoir fournir, lors de mon inscription, mon nom et prénom, mon adresse mail et mon adresse afin de faciliter les échanges avec le professeur.
 ### Paramètres 
