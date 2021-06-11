@@ -115,6 +115,6 @@ Une page de commentaires/avis est accessible depuis la page d'accueil du site, l
 
 # 4) Documentation et testing de l'API
 
-## Postman
-Postman est la plateforme de collaboration pour le développement d'API.<br>
-Pour la documentation ainsi que pour le testing nous avons choisi d'utiliser cet outil très pratique combinant à la fois des fonctionnalités permettant de documenter notre API et d'effectuer les tests de celle-ci.
+## Thunder Client
+Thunder Client est une extension de Visual Studio Code pour le développement d'API.<br>
+Nous avons choisi d'utiliser cet outil très pratique afin de tester nos API.
