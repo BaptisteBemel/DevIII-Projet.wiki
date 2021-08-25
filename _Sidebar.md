@@ -24,6 +24,7 @@
 * [R13 Linter](https://github.com/BaptisteBemel/DevIII-Projet/wiki/Linter)
 * [R18 WorkFlow choisi](https://github.com/BaptisteBemel/DevIII-Projet/wiki/Workflow-Git)
 * [R13 Testing](https://github.com/BaptisteBemel/DevIII-Projet/wiki/Testing)
+* [R10 Manuel d'installation](https://github.com/BaptisteBemel/DevIII-Projet/wiki/Manuel-Installation)
 
 # API
 * [R9 Présentation API](https://github.com/BaptisteBemel/DevIII-Projet/wiki/API-du-Projet)
