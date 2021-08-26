@@ -8,6 +8,7 @@
 * [R2 US Perso Arthur Schamroth 2](https://github.com/BaptisteBemel/DevIII-Projet/wiki/User-Story-Personnelle-Arthur-Schamroth-2)
 * [R2 US Perso Louis Carlier](https://github.com/BaptisteBemel/DevIII-Projet/wiki/User-Story-Personnelle-Louis-Carlier)
 * [R2 US Perso Baptiste Bemelmans](https://github.com/BaptisteBemel/DevIII-Projet/wiki/User-Story-Personnelle-Baptiste-Bemelmans)
+* [R2 US Perso Baptiste Bemelmans 2](https://github.com/BaptisteBemel/DevIII-Projet/wiki/User-Story-Personnelle-Baptiste-Bemelmans-2)
 * [R2 US Perso Nicolas Martou](https://github.com/BaptisteBemel/DevIII-Projet/wiki/User-Story-Personnelle-Nicolas-Martou)
 * [R2 US Perso Nicolas Martou 2](https://github.com/BaptisteBemel/DevIII-Projet/wiki/User-story-personnelle-Nicolas-Martou-2)
 
