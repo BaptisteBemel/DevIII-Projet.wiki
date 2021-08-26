@@ -39,4 +39,4 @@ La liaison avec la base de données sera faite à partir d'une API qui récupèr
 
 ## En cas de réussite ou d'échec
 En cas de réussite, l'élève a accès à ses ressources ou une page vide si il n'a pas de ressources attribuées. Il peut les télécharger sur sa machine.
-Si l'élève essaie de télécharger un fichier qui n'est plus disponible, le téléchargement n'aura pas lieu.
+Si l'élève essaie de télécharger un fichier qui n'est plus disponible, le téléchargement n'aura pas lieu et l'utilisateur sera prévenu.
