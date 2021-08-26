@@ -19,9 +19,15 @@ Cette fonctionnalité permet l'accès au site complet et pouvoir être identifi�
 ## US4) Disponibilité de rendez-vous
 En tant que professeur, je souhaite pouvoir donner mes disponibilités du mois afin de permettre la prise de rendez-vous pour les élèves.
 
+## US4.1) Affichage de rendez-vous
+En tant que professeur, je souhaites pouvoir visualiser tous les rendez enregistré où un élève s'est inscrit afin d'avoir un visuel sur les heures que je dois réaliser.
+
 Le professeur a accès à un calendrier (planning) où ses dates de cours y sont répertoriés.
 ## US5) Prise de rendez-vous
 En tant qu'étudiant, je souhaite pouvoir sélectionner une plage horaire disponible afin de prendre rendez-vous avec le professeur.
+
+## US5.1) Affichage de rendez-vous
+En temps qu'élève, je souhaite pouvoir observer mes rendez-vous enregistrés dernièrement afin d'être informé de ce que j'ai inscrit.
 
 L'étudiant à la possibilité de voir les heures disponibles du professeur afin de s'y inscrire.
 ## US6) Administration du professeur sur son site
