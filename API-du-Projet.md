@@ -137,6 +137,12 @@ Il faut que des plages horaires aient été mises à disposition et que des él�
 ### Scénario
 En tant qu'utilisateur connecté en tant qu'élève, je souhaite pouvoir récupérer tous les informations concernant les fichiers qui me sont mis à disposition par le professeur ainsi qu'un lien pour pouvoir les télécharger.
 
+## 3.17) depot_post : Poste les informations lié au fichier et le fichier sur la base de données
+### Scénario
+En tant que professeur, je souhaite pouvoir déposer des ressources en ligne afin de faciliter l'apprentissage de chaque élève.
+### Critères d'acceptation
+Tous les champs disponibles doivent être remplis et l'élève sélectionné doit exister.
+
 # 4) Documentation et testing de l'API
 
 ## Thunder Client
