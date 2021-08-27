@@ -143,7 +143,7 @@ En tant que professeur, je souhaite pouvoir déposer des ressources en ligne afi
 ### Critères d'acceptation
 Tous les champs disponibles doivent être remplis et l'élève sélectionné doit exister.
 
-## 3.18) api_user_calendrier
+## 3.18) api_user_calendrier : Récupère tous les rendez-vous de l'élève
 ### Scénario
 En temps qu'élève, je souhaite pouvoir observer mes rendez-vous enregistrés dernièrement afin d'être informé de ce que j'ai inscrit.
 
