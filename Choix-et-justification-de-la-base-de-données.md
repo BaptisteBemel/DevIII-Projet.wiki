@@ -11,6 +11,10 @@ Nous avons choisi MariaDB pour la prise en charge du php, car c'est livré avec 
 Dans l'attente des résolution des problèmes concernant nos VPS, nous avons décidé de placer notre base de données sur un serveur afin que nous puissions tous y accéder assez simplement.<br>
 Nous avons finalement décidé de conserver cette configuration concernant la base de données.
 
+## Schéma
+![schemaDb](https://user-images.githubusercontent.com/63234160/131086028-5ed07d92-781c-486e-a296-65a44c61c7b3.PNG)
+
+
 ## Sources 
 * [guru99](https://www.guru99.com/mariadb-vs-mysql.html#:~:text=KEY%20DIFFERENCE,MySQL%20has%20lesser%20storage%20engines.&text=MariaDB%20is%20Open%20Source%20whereas,MariaDB%20is%20faster%20than%20MySQL.)
 * [panoply](https://blog.panoply.io/a-comparative-vmariadb-vs-mysql)
