@@ -36,7 +36,7 @@ Utilisant un service en ligne nous n'avons pas dû citer d'ouverture de ports, n
 Heroku permet la création de sous-administrateur dans nos projets. Ainsi, nous avons chacun un compte Heroku sous-administrateur intégré dans le projet Heroku de Baptiste, qui est lui administrateur. 
 
 ### Base de données
-Pour la base de données, nous nous sommes orientés pour une base de données hébergées sur OVH. Le système de backup est organisé de manière automatique, une sauvegarde par jour s'effaçant au bout d'un mois pour permettre la récupération des données en cas de crash de la base de données. <br>
+Pour la base de données, nous nous sommes orientés vers une base de données hébergées sur OVH. Le système de backup est organisé de manière automatique, une sauvegarde par jour s'effaçant au bout d'un mois pour permettre la récupération des données en cas de crash de la base de données. <br>
 Nous avons deux rôles au sein de notre base de données, l'administrateur, qui est ici le propriétaire de celle-ci, ainsi qu'un sous-administrateur qui est ici Arthur. <br>
 Cette base de données n'est évidemment pas accessible de l'extérieur sans les identifiants et les mots de passe pour s'y connecter.<br>
 Les mots de passe y sont cryptés afin d'assurer une sécurité légale des utilisateurs.<br>
