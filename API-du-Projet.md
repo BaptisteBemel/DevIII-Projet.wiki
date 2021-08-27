@@ -113,6 +113,30 @@ Les paramètres utilisés sont l'identifiant de l'utilisateur ainsi que son mess
 ### Critères d'acceptation
 Une page de commentaires/avis est accessible depuis la page d'accueil du site, l'ajout de commentaire y est disponible uniquement pour les personnes connectées et un message d'erreur apparait si le formulaire n'est pas correctement complété.
 
+## 3.13) dispo_delete : Permet au professeur la suppression d'une plage horaire disponible.
+### Scénario 
+En tant que professeur, j'aimerais pouvoir supprimer une plage horaire mise à disposition afin de pouvoir retirer une erreur ou changer d'avis.
+### Paramètres
+L'identifiant de la plage horaire disponible est envoyé en paramètre.
+### Critères d'acceptation
+Il faut au moins une plage horaire avec son identifiant.
+
+## 3.14) dispo_all : Récupère toutes les plages horaires pour vérifier la possibilité d'un ajout
+### Scénario
+En tant que professeur, je souhaite pouvoir récupérer tous les plages horaires afin de vérifier qu'il m'est possible d'ajouter une nouvelle plage sans que ça chevauche une plage horaire déjà prévue.
+### Critères d'acceptation
+Il faut avoir choisit une nouvelle plage horaire et avoir déjà déposé d'anciennes plages horaires.
+
+## 3.15) reservations: Récupère tous les rendez-vous
+### Scénario
+En tant que professeur, je souhaite pouvoir récupérer tous les rendez-vous afin de connaitre mes rendez-vous.
+### Critères d'acceptation
+Il faut que des plages horaires aient été mises à disposition et que des élèves les aient réservées.
+
+## 3.16) ressources: Récupère les informations des fichiers attribués à un élève par le professeur
+### Scénario
+En tant qu'utilisateur connecté en tant qu'élève, je souhaite pouvoir récupérer tous les informations concernant les fichiers qui me sont mis à disposition par le professeur ainsi qu'un lien pour pouvoir les télécharger.
+
 # 4) Documentation et testing de l'API
 
 ## Thunder Client
