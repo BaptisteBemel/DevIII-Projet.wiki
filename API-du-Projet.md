@@ -143,6 +143,11 @@ En tant que professeur, je souhaite pouvoir déposer des ressources en ligne afi
 ### Critères d'acceptation
 Tous les champs disponibles doivent être remplis et l'élève sélectionné doit exister.
 
+## 3.18) api_user_calendrier
+### Scénario
+En temps qu'élève, je souhaite pouvoir observer mes rendez-vous enregistrés dernièrement afin d'être informé de ce que j'ai inscrit.
+
+
 # 4) Documentation et testing de l'API
 
 ## Thunder Client
